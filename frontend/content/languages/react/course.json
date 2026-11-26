@@ -1,0 +1,128 @@
+{
+  "id": "react",
+  "title": "React",
+  "description": "Biblioteca de JavaScript para crear interfaces con componentes.",
+  "levels": [
+    "beginner",
+    "intermediate",
+    "advanced",
+    "professional"
+  ],
+  "prerequisites": [
+    "javascript"
+  ],
+  "modules": [
+    {
+      "id": "beginner",
+      "title": "Estructuras y herramientas básicas",
+      "level": "beginner",
+      "topics": [
+        "Qué es React",
+        "Requisitos previos",
+        "JSX",
+        "Componentes",
+        "Props"
+      ],
+      "lessons": [
+        {
+          "id": "react-introduccion",
+          "title": "Componentes y props en React",
+          "level": "beginner",
+          "estimatedMinutes": 12,
+          "contentFile": "beginner/introduccion.md",
+          "exercise": {
+            "prompt": "Usa Saludo para mostrar un mensaje para Leo y otro para Marta dentro de App.",
+            "hint": "Devuelve ambos componentes dentro de un solo contenedor o fragmento.",
+            "solution": "Usa un fragmento <> que contenga <Saludo nombre=\"Leo\" /> y <Saludo nombre=\"Marta\" />, y ciérralo con </>."
+          }
+        },
+        {
+          "id": "react-estado-eventos",
+          "title": "Estado y eventos en React",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "beginner/estado-eventos.md",
+          "terms": [
+            "evento",
+            "manejador",
+            "biblioteca"
+          ],
+          "exercise": {
+            "prompt": "Haz que cada pulsación agregue dos unidades. Predice el texto después de cero, una y tres pulsaciones.",
+            "hint": "Cambia el cálculo dentro de la función que recibe actual.",
+            "solution": "Usa setCantidad(actual => actual + 2). Se muestra «Unidades: 0», luego «Unidades: 2» y, tras tres pulsaciones, «Unidades: 6»."
+          }
+        },
+        {
+          "id": "react-inventario-listas",
+          "title": "Listas, claves y estado del inventario en React",
+          "level": "beginner",
+          "estimatedMinutes": 17,
+          "contentFile": "beginner/inventario-listas.md",
+          "terms": [
+            "arreglo",
+            "condicional"
+          ],
+          "exercise": {
+            "prompt": "Si colocas Regla al principio y cambias el stock de Cuaderno a cero, indica las tres salidas y la clave de Regla.",
+            "hint": "La clave depende del código y se conserva al cambiar el orden.",
+            "solution": "Se muestran «Regla: 2», «Cuaderno: Agotado» y «Lápiz: Agotado». La clave de Regla es C30."
+          }
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Aplicaciones y herramientas intermedias",
+      "level": "intermediate",
+      "topics": [
+        "Formularios",
+        "Hooks",
+        "useState",
+        "useEffect",
+        "useRef",
+        "useContext",
+        "React Router",
+        "Consumo de APIs",
+        "Componentes reutilizables"
+      ],
+      "lessons": []
+    },
+    {
+      "id": "advanced",
+      "title": "Técnicas avanzadas",
+      "level": "advanced",
+      "topics": [
+        "useReducer",
+        "useMemo",
+        "useCallback",
+        "Custom hooks",
+        "Context API",
+        "Gestión de estado",
+        "Optimización de renderizados",
+        "Lazy loading",
+        "Manejo de errores"
+      ],
+      "lessons": []
+    },
+    {
+      "id": "professional",
+      "title": "Aplicación profesional",
+      "level": "professional",
+      "topics": [
+        "Arquitectura de proyectos React",
+        "Separación de responsabilidades",
+        "Autenticación",
+        "Rutas protegidas",
+        "Formularios avanzados",
+        "Testing",
+        "Accesibilidad",
+        "Rendimiento",
+        "Seguridad",
+        "Despliegue",
+        "Mantenimiento de aplicaciones existentes"
+      ],
+      "lessons": []
+    }
+  ]
+}

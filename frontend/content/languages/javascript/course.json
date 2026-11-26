@@ -1,0 +1,135 @@
+{
+  "id": "javascript",
+  "title": "JavaScript",
+  "description": "Lenguaje para interfaces web y aplicaciones.",
+  "levels": [
+    "beginner",
+    "intermediate",
+    "advanced",
+    "professional"
+  ],
+  "prerequisites": [
+    "fundamentos"
+  ],
+  "modules": [
+    {
+      "id": "beginner",
+      "title": "Estructuras y herramientas básicas",
+      "level": "beginner",
+      "topics": [
+        "Introducción a JavaScript",
+        "Consola del navegador",
+        "Variables",
+        "Var, let y const",
+        "Tipos de datos",
+        "Operadores",
+        "Condicionales",
+        "Bucles"
+      ],
+      "lessons": [
+        {
+          "id": "javascript-introduccion",
+          "title": "Variables y tipos en JavaScript",
+          "level": "beginner",
+          "estimatedMinutes": 12,
+          "contentFile": "beginner/introduccion.md",
+          "exercise": {
+            "prompt": "Con capacidad 20 y 7 asistentes, simula la llegada de 4 y calcula los lugares libres.",
+            "hint": "Actualiza asistentes antes de restarlo de capacidad.",
+            "solution": "El nuevo contador es 11. Quedan 9 lugares libres."
+          }
+        },
+        {
+          "id": "javascript-funciones",
+          "title": "Funciones y valores de retorno en JavaScript",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "beginner/funciones.md",
+          "terms": [
+            "funcion",
+            "funcion-pura"
+          ],
+          "exercise": {
+            "prompt": "Calcula el total para 2 unidades a 120 y 5 a 15. Luego indica qué valor devuelve subtotal(120, 0).",
+            "hint": "Cada llamada devuelve el producto de sus dos argumentos.",
+            "solution": "Los subtotales son 240 y 75 y el total es 315. Con cantidad 0 devuelve 0."
+          }
+        },
+        {
+          "id": "javascript-gastos-colecciones",
+          "title": "Validar y resumir gastos con arreglos y objetos",
+          "level": "beginner",
+          "estimatedMinutes": 18,
+          "contentFile": "beginner/gastos-colecciones.md",
+          "terms": [
+            "arreglo",
+            "funcion-pura"
+          ],
+          "exercise": {
+            "prompt": "Usa Papel con importe 90, Cinta con importe como cadena «30» y Marcador con importe 15. Escribe el total y el índice descartado.",
+            "hint": "Una cadena con dígitos falla la validación numérica. El primer índice es cero.",
+            "solution": "El total es 105 y el índice descartado es 1."
+          }
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Aplicaciones y herramientas intermedias",
+      "level": "intermediate",
+      "topics": [
+        "Arrow functions",
+        "Métodos de arreglos",
+        "Map, filter y reduce",
+        "Desestructuración",
+        "Spread y rest",
+        "Scope",
+        "Hoisting",
+        "DOM",
+        "Eventos",
+        "Formularios",
+        "LocalStorage",
+        "SessionStorage",
+        "Módulos"
+      ],
+      "lessons": []
+    },
+    {
+      "id": "advanced",
+      "title": "Técnicas avanzadas",
+      "level": "advanced",
+      "topics": [
+        "Closures",
+        "Prototipos",
+        "Clases",
+        "Promesas",
+        "Async y await",
+        "Event Loop",
+        "Fetch API",
+        "JSON",
+        "Manejo de errores",
+        "Programación funcional",
+        "Debounce y throttle"
+      ],
+      "lessons": []
+    },
+    {
+      "id": "professional",
+      "title": "Aplicación profesional",
+      "level": "professional",
+      "topics": [
+        "Consumo de APIs",
+        "Arquitectura de aplicaciones JavaScript",
+        "Componentes reutilizables",
+        "Gestión de estado",
+        "Enrutamiento",
+        "Seguridad en el navegador",
+        "Optimización del rendimiento",
+        "Testing",
+        "Depuración",
+        "Organización de proyectos frontend"
+      ],
+      "lessons": []
+    }
+  ]
+}

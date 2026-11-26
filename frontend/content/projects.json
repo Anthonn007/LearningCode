@@ -1,0 +1,249 @@
+[
+  {
+    "id": "calculadora-gastos",
+    "title": "Calculadora de gastos",
+    "level": "Principiante",
+    "technology": "JavaScript",
+    "minutes": 90,
+    "description": "Construye un programa de consola que resume una jornada de gastos y calcula cuánto queda del presupuesto.",
+    "context": "Una persona que administra los gastos de un puesto de ventas necesita cerrar el día con un total verificable y saber si superó el presupuesto.",
+    "objectives": [
+      "Representar una colección de gastos con objetos.",
+      "Separar validación, cálculo y presentación.",
+      "Probar el cero, el límite del presupuesto y los datos inválidos."
+    ],
+    "prerequisites": [
+      {
+        "course": "javascript",
+        "lesson": "javascript-funciones",
+        "label": "Funciones y valores de retorno en JavaScript"
+      },
+      {
+        "course": "fundamentos",
+        "lesson": "fundamentos-logica-bucles",
+        "label": "Repetición con bucles"
+      },
+      {
+        "course": "javascript",
+        "lesson": "javascript-gastos-colecciones",
+        "label": "Validar y resumir gastos con arreglos y objetos"
+      },
+      {
+        "course": "dart",
+        "lesson": "dart-funciones-gastos",
+        "label": "Funciones y saldo del presupuesto en Dart"
+      },
+      {
+        "course": "nodejs",
+        "lesson": "nodejs-gastos-cli",
+        "label": "Argumentos y códigos de salida en Node.js"
+      }
+    ],
+    "requirements": [
+      "Recibe un presupuesto y una lista de gastos en pesos enteros. Cada gasto lleva una descripción y un importe mayor que cero.",
+      "Calcula el total de los gastos aceptados y el saldo como presupuesto menos total. Identifica saldo disponible, presupuesto agotado y exceso.",
+      "Rechaza el presupuesto si no es un entero mayor o igual a cero. Descarta los gastos inválidos e indica cuáles se descartaron."
+    ],
+    "quality": [
+      "El cálculo recibe los datos por argumento y devuelve un resumen que pueda probarse sin leer ni escribir en la consola.",
+      "Usa nombres que indiquen las unidades. El alcance usa pesos enteros."
+    ],
+    "stories": [
+      "Como responsable del puesto, quiero conocer el total y el saldo para planificar el siguiente día.",
+      "Como responsable del puesto, quiero identificar gastos descartados para corregir sus datos."
+    ],
+    "acceptance": [
+      "Con presupuesto 500 y gastos válidos de 120 y 80, el total es 200 y el saldo disponible es 300.",
+      "Con presupuesto 200 y un gasto de 200, el saldo es 0 y el estado es presupuesto agotado.",
+      "Con presupuesto 100 y un gasto de 120, el saldo es -20 y el exceso es 20.",
+      "Una descripción vacía o un importe inválido identifica ese gasto como descartado y lo excluye del total."
+    ],
+    "model": [
+      "Presupuesto: un entero mayor o igual a cero.",
+      "Gasto: descripción no vacía e importe entero positivo.",
+      "Resumen: total, saldo, estado y lista de gastos descartados."
+    ],
+    "architecture": "Separa el programa de consola de las funciones de cálculo. Usa datos de ejemplo en memoria para la primera versión.",
+    "structure": "calculadora-gastos/\n  gastos.mjs        Funciones de validación y cálculo\n  informe.mjs       Datos de ejemplo y salida de consola\n  gastos.test.mjs   Casos de prueba\n  README.md         Instrucciones de ejecución",
+    "stages": [
+      {
+        "id": "diseno",
+        "title": "Diseña el resumen",
+        "tasks": [
+          "Escribe dos entradas válidas y una inválida y calcula a mano el resultado esperado.",
+          "Define qué información devuelve el resumen si no hay gastos."
+        ]
+      },
+      {
+        "id": "calculo",
+        "title": "Valida y acumula",
+        "tasks": [
+          "Implementa la validación de la descripción y el importe.",
+          "Recorre los gastos y acumula solo los válidos. Calcula el saldo y asigna su estado."
+        ]
+      },
+      {
+        "id": "entrega",
+        "title": "Presenta y verifica",
+        "tasks": [
+          "Muestra el resultado desde el archivo de consola.",
+          "Ejecuta las pruebas y explica en el README cómo iniciar el programa."
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "input": "Presupuesto 0, lista vacía",
+        "expected": "Total 0, saldo 0 y presupuesto agotado."
+      },
+      {
+        "input": "Presupuesto 200, gastos de 120 y 80",
+        "expected": "Total 200 y saldo 0."
+      },
+      {
+        "input": "Presupuesto 90, un gasto válido de 95 y otro con importe -5",
+        "expected": "Total 95, saldo -5 y el importe -5 aparece como descartado."
+      },
+      {
+        "input": "Presupuesto -1",
+        "expected": "Error de validación del presupuesto."
+      }
+    ],
+    "deliverables": [
+      "Código de cálculo y programa de consola.",
+      "Casos de prueba con resultados esperados y comprobados.",
+      "README con instrucciones y una muestra de salida."
+    ]
+  },
+  {
+    "id": "inventario-salidas",
+    "title": "Control de salidas de inventario",
+    "level": "Intermedio",
+    "technology": "Pseudocódigo o lenguaje a elección",
+    "minutes": 150,
+    "description": "Diseña un inventario que registre salidas, proteja las existencias y muestre un historial de movimientos.",
+    "context": "Un negocio necesita saber cuántas unidades quedan después de cada entrega. Las solicitudes que no puedan atenderse deben conservar las existencias.",
+    "objectives": [
+      "Modelar productos y movimientos con identificadores.",
+      "Separar el cálculo de una salida del cambio de estado.",
+      "Usar criterios de aceptación para probar los límites."
+    ],
+    "prerequisites": [
+      {
+        "course": "fundamentos",
+        "lesson": "fundamentos-resolucion-algoritmo",
+        "label": "Diseño y comprobación del algoritmo"
+      },
+      {
+        "course": "fundamentos",
+        "lesson": "fundamentos-resolucion-pruebas",
+        "label": "Casos de prueba y valores límite"
+      },
+      {
+        "course": "fundamentos",
+        "lesson": "fundamentos-estructuras-diccionarios-conjuntos",
+        "label": "Diccionarios, conjuntos y tablas hash"
+      },
+      {
+        "course": "sql",
+        "lesson": "sql-reportes-agrupados",
+        "label": "Reportes agrupados con GROUP BY y HAVING"
+      },
+      {
+        "course": "csharp",
+        "lesson": "csharp-metodos-inventario",
+        "label": "Métodos para calcular una salida de inventario"
+      },
+      {
+        "course": "php",
+        "lesson": "php-funciones-inventario",
+        "label": "Funciones y validación de salidas en PHP"
+      },
+      {
+        "course": "cpp",
+        "lesson": "cpp-funciones-stock",
+        "label": "Funciones y validación de stock en C++"
+      },
+      {
+        "course": "react",
+        "lesson": "react-inventario-listas",
+        "label": "Listas, claves y estado del inventario en React"
+      }
+    ],
+    "requirements": [
+      "Carga productos iniciales con códigos únicos y existencias enteras no negativas.",
+      "Registra una salida cuando el código exista, la cantidad sea un entero positivo y haya unidades suficientes.",
+      "Actualiza el stock y agrega al historial un movimiento por cada salida aceptada. Devuelve un motivo cuando una solicitud se rechaza.",
+      "Permite consultar el stock por código y listar los movimientos en el orden en que ocurrieron."
+    ],
+    "quality": [
+      "La práctica usa un solo proceso con datos en memoria.",
+      "Incluye mensajes distintos para cantidad inválida, producto desconocido y stock insuficiente. Si coinciden varios errores, comprueba en ese orden."
+    ],
+    "stories": [
+      "Como encargado de almacén, quiero registrar una entrega para mantener actualizadas las existencias.",
+      "Como responsable de inventario, quiero consultar el historial para comprobar qué salidas cambiaron el stock."
+    ],
+    "acceptance": [
+      "Una salida igual al stock disponible se acepta y deja el producto en cero.",
+      "Una salida rechazada conserva el stock y la cantidad de movimientos.",
+      "Dos salidas aceptadas del mismo producto usan el saldo actualizado y se listan en el orden de aceptación."
+    ],
+    "model": [
+      "Producto: código, nombre y stock.",
+      "Solicitud: código de producto y cantidad solicitada.",
+      "Movimiento: código, cantidad, stock anterior y stock resultante. El historial conserva el orden."
+    ],
+    "architecture": "Representa el catálogo con un diccionario por código. Mantén la regla de cálculo separada de la operación que actualiza el producto y agrega un movimiento.",
+    "structure": "control-inventario/\n  inventario       Catálogo, operación de salida e historial\n  demostracion     Productos iniciales y solicitudes de ejemplo\n  pruebas          Casos de aceptación y de error\n  README.md        Decisiones e instrucciones\n\nUsa la extensión del lenguaje elegido o archivos .md para el pseudocódigo.",
+    "stages": [
+      {
+        "id": "modelo",
+        "title": "Define productos y movimientos",
+        "tasks": [
+          "Carga dos productos con códigos distintos y cantidades conocidas.",
+          "Escribe la información exacta que debe guardar un movimiento."
+        ]
+      },
+      {
+        "id": "salidas",
+        "title": "Aplica las reglas de salida",
+        "tasks": [
+          "Implementa las validaciones en el orden acordado.",
+          "Actualiza las existencias y registra el movimiento en la rama aceptada."
+        ]
+      },
+      {
+        "id": "verificacion",
+        "title": "Consulta y prueba el historial",
+        "tasks": [
+          "Agrega la consulta de existencias por código y la lista cronológica de movimientos.",
+          "Comprueba una secuencia de salidas sobre el mismo producto."
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "input": "A12 con stock 8, solicitud de 8",
+        "expected": "Se acepta, quedan 0 y el historial contiene un movimiento."
+      },
+      {
+        "input": "A12 con stock 8, solicitud de 9",
+        "expected": "Se rechaza por stock insuficiente. Quedan 8 y el historial sigue vacío."
+      },
+      {
+        "input": "Código Z99 inexistente, solicitud de 1",
+        "expected": "Se rechaza por producto desconocido sin afectar el catálogo."
+      },
+      {
+        "input": "A12 con stock 8, salidas de 3 y 4",
+        "expected": "Los movimientos dejan 5 y 1 unidades, en ese orden."
+      }
+    ],
+    "deliverables": [
+      "Modelo de datos y pasos de la solución.",
+      "Programa o pseudocódigo completo con un ejemplo reproducible.",
+      "Tabla de pruebas con entradas, resultados esperados y resultados observados."
+    ]
+  }
+]

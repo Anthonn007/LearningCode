@@ -1,0 +1,337 @@
+[
+  {
+    "title": "Programar desde cero",
+    "prerequisites": [],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Introducción a la programación",
+        "module": "introduccion"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Lógica de programación",
+        "module": "logica"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Estructuras de datos",
+        "module": "module-03"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Algoritmos",
+        "module": "module-04"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Paradigmas de programación",
+        "module": "module-05"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Programación orientada a objetos",
+        "module": "module-06"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Pensamiento lógico y resolución de problemas",
+        "module": "module-07"
+      },
+      {
+        "courses": [],
+        "title": "Git"
+      },
+      {
+        "courses": [],
+        "title": "Calculadora de gastos",
+        "project": "calculadora-gastos"
+      },
+      {
+        "courses": [],
+        "title": "Control de salidas de inventario",
+        "project": "inventario-salidas"
+      }
+    ]
+  },
+  {
+    "title": "Backend con C#",
+    "prerequisites": [],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Fundamentos"
+      },
+      {
+        "courses": [
+          "csharp"
+        ],
+        "title": "C#"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Programación orientada a objetos",
+        "module": "module-06"
+      },
+      {
+        "courses": [
+          "sql"
+        ],
+        "title": "SQL"
+      },
+      {
+        "courses": [],
+        "title": "Git, ASP.NET Core y APIs REST"
+      },
+      {
+        "courses": [],
+        "title": "Entity Framework, pruebas y proyecto"
+      }
+    ]
+  },
+  {
+    "title": "Backend con Node.js",
+    "prerequisites": [
+      "javascript"
+    ],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Fundamentos"
+      },
+      {
+        "courses": [
+          "javascript"
+        ],
+        "title": "JavaScript"
+      },
+      {
+        "courses": [],
+        "title": "JavaScript avanzado"
+      },
+      {
+        "courses": [
+          "nodejs"
+        ],
+        "title": "Node.js"
+      },
+      {
+        "courses": [],
+        "title": "Express"
+      },
+      {
+        "courses": [
+          "sql"
+        ],
+        "title": "SQL"
+      },
+      {
+        "courses": [],
+        "title": "APIs, autenticación, pruebas y proyecto"
+      }
+    ]
+  },
+  {
+    "title": "Backend con PHP",
+    "prerequisites": [],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Fundamentos"
+      },
+      {
+        "courses": [
+          "php"
+        ],
+        "title": "PHP"
+      },
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Programación orientada a objetos",
+        "module": "module-06"
+      },
+      {
+        "courses": [
+          "sql"
+        ],
+        "title": "SQL"
+      },
+      {
+        "courses": [],
+        "title": "Composer, MVC y Laravel"
+      },
+      {
+        "courses": [],
+        "title": "APIs, pruebas y proyecto"
+      }
+    ]
+  },
+  {
+    "title": "Frontend",
+    "prerequisites": [],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Fundamentos"
+      },
+      {
+        "courses": [],
+        "title": "HTML y CSS"
+      },
+      {
+        "courses": [
+          "javascript"
+        ],
+        "title": "JavaScript"
+      },
+      {
+        "courses": [],
+        "title": "DOM y APIs"
+      },
+      {
+        "courses": [
+          "react"
+        ],
+        "title": "React"
+      },
+      {
+        "courses": [],
+        "title": "Accesibilidad, pruebas y proyecto"
+      }
+    ]
+  },
+  {
+    "title": "Full Stack",
+    "prerequisites": [
+      "javascript"
+    ],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Fundamentos"
+      },
+      {
+        "courses": [],
+        "title": "HTML y CSS"
+      },
+      {
+        "courses": [
+          "javascript"
+        ],
+        "title": "JavaScript"
+      },
+      {
+        "courses": [
+          "react"
+        ],
+        "title": "React"
+      },
+      {
+        "courses": [
+          "csharp",
+          "php",
+          "nodejs"
+        ],
+        "title": "Especialización de backend"
+      },
+      {
+        "courses": [
+          "sql"
+        ],
+        "title": "SQL"
+      },
+      {
+        "courses": [],
+        "title": "APIs, seguridad, Git, DevOps y proyecto"
+      }
+    ]
+  },
+  {
+    "title": "Desarrollo móvil",
+    "prerequisites": [],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Fundamentos"
+      },
+      {
+        "courses": [
+          "dart"
+        ],
+        "title": "Dart"
+      },
+      {
+        "courses": [],
+        "title": "Programación orientada a objetos y asincronía"
+      },
+      {
+        "courses": [],
+        "title": "Flutter"
+      },
+      {
+        "courses": [],
+        "title": "APIs, persistencia y proyecto"
+      }
+    ]
+  },
+  {
+    "title": "Bases de datos",
+    "prerequisites": [],
+    "steps": [
+      {
+        "courses": [
+          "fundamentos"
+        ],
+        "title": "Fundamentos"
+      },
+      {
+        "courses": [
+          "sql"
+        ],
+        "title": "SQL"
+      },
+      {
+        "courses": [],
+        "title": "Modelado y consultas avanzadas"
+      },
+      {
+        "courses": [],
+        "title": "Procedimientos y transacciones"
+      },
+      {
+        "courses": [],
+        "title": "Optimización, seguridad y proyecto"
+      }
+    ]
+  }
+]

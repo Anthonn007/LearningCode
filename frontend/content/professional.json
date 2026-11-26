@@ -1,0 +1,51 @@
+{
+  "content": [
+    [
+      "Ingeniería de software",
+      [
+        [
+          "Separar responsabilidades",
+          "¿Dónde se comprueba que un pedido siga pendiente?",
+          "El servicio aplica la regla de dominio. La interfaz comunica el resultado y un adaptador guarda el cambio."
+        ],
+        [
+          "Patrón Estrategia",
+          "Diseña costes para retiro y entrega a domicilio.",
+          "Cada modalidad implementa costo(pedido). El cálculo del total llama a esa operación común."
+        ]
+      ]
+    ],
+    [
+      "Entrevistas técnicas",
+      [
+        [
+          "Diccionarios",
+          "¿Cómo distingues un código inexistente de un producto agotado?",
+          "Comprueba si la clave existe antes de leerla. Una clave presente puede tener cantidad cero."
+        ],
+        [
+          "Pruebas de límites",
+          "¿Cómo investigarías un pedido rechazado al solicitar exactamente el stock?",
+          "Reproduce el caso y revisa la comparación. Prueba valores justo antes, en y después del límite."
+        ]
+      ]
+    ]
+  ],
+  "tickets": [
+    {
+      "id": "stock-limite",
+      "title": "Corregir el límite de existencias",
+      "criteria": "Con stock 8 y cantidad 8 debe quedar 0. Con cantidad 9, rechaza y conserva las 8 unidades."
+    },
+    {
+      "id": "presupuesto",
+      "title": "Mostrar el saldo del presupuesto",
+      "criteria": "Con saldo cero muestra presupuesto agotado. Para -20 muestra exceso de 20."
+    },
+    {
+      "id": "reporte",
+      "title": "Mostrar importes faltantes",
+      "criteria": "Un pedido con importe NULL cuenta como pedido. Un importe cero sí cuenta como registrado."
+    }
+  ]
+}

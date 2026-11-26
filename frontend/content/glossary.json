@@ -1,0 +1,632 @@
+[
+  {
+    "id": "algoritmo",
+    "title": "Algoritmo",
+    "plain": "Una serie de pasos para resolver un problema.",
+    "technical": "Procedimiento finito con instrucciones definidas para transformar datos de entrada en un resultado.",
+    "example": "Ordenar tres precios de menor a mayor.",
+    "work": "Un equipo comprueba la regla de envío con valores justo debajo y encima del límite.",
+    "related": [
+      "pseudocodigo",
+      "variable"
+    ]
+  },
+  {
+    "id": "pseudocodigo",
+    "title": "Pseudocódigo",
+    "plain": "Una forma de escribir una solución con palabras e instrucciones cortas.",
+    "technical": "Representación informal de un algoritmo sin depender de la sintaxis de un lenguaje concreto.",
+    "example": "SI total >= 1000 ENTONCES mostrar «Envío gratis».",
+    "work": "El equipo revisa la regla con el área de ventas antes de implementarla.",
+    "related": [
+      "algoritmo",
+      "condicional"
+    ]
+  },
+  {
+    "id": "variable",
+    "title": "Variable",
+    "plain": "Un nombre con el que puedes acceder a un valor.",
+    "technical": "Identificador asociado a un valor cuya asignación depende de las reglas del lenguaje.",
+    "example": "cantidad = 3 guarda tres unidades para un cálculo.",
+    "work": "Un programa mantiene en stockDisponible la cantidad que puede vender.",
+    "related": [
+      "algoritmo",
+      "funcion"
+    ]
+  },
+  {
+    "id": "condicional",
+    "title": "Condicional",
+    "plain": "Una decisión que depende de una condición.",
+    "technical": "Estructura de control que selecciona qué instrucciones ejecutar según una expresión.",
+    "example": "Si quedan plazas, confirma la reserva.",
+    "work": "Un sistema rechaza pedidos que superen las existencias.",
+    "related": [
+      "algoritmo",
+      "variable"
+    ]
+  },
+  {
+    "id": "bucle",
+    "title": "Bucle",
+    "plain": "Una manera de repetir un paso.",
+    "technical": "Estructura de control que repite un bloque según una condición o los elementos de una colección.",
+    "example": "Sumar las cantidades de todos los artículos.",
+    "work": "Un proceso revisa cada fila de un informe para encontrar importes inválidos.",
+    "related": [
+      "condicional",
+      "algoritmo"
+    ]
+  },
+  {
+    "id": "funcion",
+    "title": "Función",
+    "plain": "Un bloque que puedes usar para realizar una tarea.",
+    "technical": "Unidad invocable que puede recibir argumentos y devolver un valor.",
+    "example": "calcularTotal(150, 3) devuelve 450.",
+    "work": "Un equipo prueba el cálculo del subtotal sin abrir la interfaz de ventas.",
+    "related": [
+      "variable",
+      "algoritmo"
+    ]
+  },
+  {
+    "id": "api",
+    "title": "API",
+    "plain": "Un contrato para que dos partes de un sistema se comuniquen.",
+    "technical": "Interfaz que define las operaciones disponibles, los datos aceptados y los resultados observables.",
+    "example": "Una aplicación consulta por HTTP los productos de una tienda.",
+    "work": "Frontend y backend acuerdan el formato de una respuesta antes de programarla.",
+    "related": [
+      "endpoint",
+      "biblioteca"
+    ]
+  },
+  {
+    "id": "endpoint",
+    "title": "Endpoint",
+    "plain": "Un punto de acceso a una operación de una API.",
+    "technical": "En una API HTTP, operación identificada normalmente por método y ruta.",
+    "example": "GET /api/courses solicita el catálogo.",
+    "work": "El equipo documenta qué devuelve la consulta cuando el catálogo está vacío.",
+    "related": [
+      "api"
+    ]
+  },
+  {
+    "id": "biblioteca",
+    "title": "Biblioteca",
+    "plain": "Código reutilizable que puedes incorporar a tu programa.",
+    "technical": "Conjunto de funciones, componentes u otros recursos con una interfaz definida.",
+    "example": "React ofrece herramientas para construir interfaces con componentes.",
+    "work": "Un equipo verifica qué versión utiliza antes de actualizar una dependencia.",
+    "related": [
+      "api",
+      "runtime"
+    ]
+  },
+  {
+    "id": "runtime",
+    "title": "Entorno de ejecución",
+    "plain": "El entorno donde corre un programa.",
+    "technical": "Conjunto de servicios que ejecutan código y ofrecen recursos o APIs disponibles durante la ejecución.",
+    "example": "Node.js ejecuta JavaScript y expone APIs para leer archivos.",
+    "work": "Un equipo usa la misma versión de Node.js en desarrollo y en sus pruebas.",
+    "related": [
+      "api",
+      "biblioteca"
+    ]
+  },
+  {
+    "id": "bug",
+    "title": "Bug",
+    "plain": "Un defecto que causa un resultado incorrecto.",
+    "technical": "Fallo del software que puede reproducirse cuando se cumplen ciertas condiciones.",
+    "example": "Un descuento empieza en 1001 aunque la regla dice a partir de 1000.",
+    "work": "Un ticket registra los pasos, el resultado esperado y el observado.",
+    "related": [
+      "condicional",
+      "commit"
+    ]
+  },
+  {
+    "id": "commit",
+    "title": "Commit",
+    "plain": "Un registro de un cambio en Git.",
+    "technical": "Objeto que registra una versión del árbol de archivos y enlaza con sus padres cuando existen.",
+    "example": "Registrar el arreglo del umbral de descuento con un mensaje descriptivo.",
+    "work": "Durante una revisión, el equipo usa el historial para entender por qué cambió una regla.",
+    "related": [
+      "bug"
+    ]
+  },
+  {
+    "id": "arreglo",
+    "title": "Arreglo",
+    "plain": "Una secuencia que puedes consultar por posición.",
+    "technical": "Colección indexada que en su forma clásica usa almacenamiento contiguo y una longitud fija.",
+    "example": "Leer el tercer valor con índice 2.",
+    "work": "Una aplicación guarda las temperaturas de siete días.",
+    "related": [
+      "lista",
+      "matriz"
+    ]
+  },
+  {
+    "id": "lista",
+    "title": "Lista dinámica",
+    "plain": "Una secuencia que puede crecer al agregar elementos.",
+    "technical": "Colección ordenada que puede cambiar de tamaño. Una implementación típica utiliza un arreglo redimensionable.",
+    "example": "Agregar una nueva venta al final.",
+    "work": "Un formulario acumula renglones a medida que el usuario los añade.",
+    "related": [
+      "arreglo",
+      "lista-enlazada"
+    ]
+  },
+  {
+    "id": "matriz",
+    "title": "Matriz",
+    "plain": "Una tabla en la que cada dato tiene fila y columna.",
+    "technical": "Organización rectangular bidimensional con acceso por dos índices.",
+    "example": "Leer el asiento en fila 1 y columna 2.",
+    "work": "Un mapa de asientos representa cada plaza en una celda.",
+    "related": [
+      "arreglo"
+    ]
+  },
+  {
+    "id": "diccionario",
+    "title": "Diccionario",
+    "plain": "Una colección que asocia cada clave a un valor.",
+    "technical": "Tipo abstracto de datos que permite consultar, insertar y actualizar valores asociados a claves únicas.",
+    "example": "Buscar el precio a partir de un código de producto.",
+    "work": "Un inventario consulta existencias por identificador.",
+    "related": [
+      "conjunto",
+      "tabla-hash"
+    ]
+  },
+  {
+    "id": "conjunto",
+    "title": "Conjunto",
+    "plain": "Una colección de elementos únicos.",
+    "technical": "Tipo abstracto que representa valores distintos y admite operaciones de pertenencia.",
+    "example": "Guardar una sola vez cada código procesado.",
+    "work": "Una importación identifica duplicados antes de guardar los registros.",
+    "related": [
+      "diccionario",
+      "tabla-hash"
+    ]
+  },
+  {
+    "id": "tabla-hash",
+    "title": "Tabla hash",
+    "plain": "Una forma de ubicar un dato a partir de su clave.",
+    "technical": "Estructura que usa una función hash para localizar entradas y aplica una estrategia de resolución de colisiones.",
+    "example": "Dos claves que llegan a la misma posición se mantienen distinguibles.",
+    "work": "La implementación de un diccionario reduce el trabajo de buscar registros por clave.",
+    "related": [
+      "diccionario",
+      "conjunto"
+    ]
+  },
+  {
+    "id": "pila",
+    "title": "Pila",
+    "plain": "Una colección de la que sale primero lo que entró al final.",
+    "technical": "Estructura LIFO con operaciones para apilar y desapilar desde el mismo extremo.",
+    "example": "Quitar primero la última acción guardada.",
+    "work": "Un editor implementa el historial de deshacer.",
+    "related": [
+      "cola"
+    ]
+  },
+  {
+    "id": "cola",
+    "title": "Cola",
+    "plain": "Una colección que atiende los elementos en orden de llegada.",
+    "technical": "Estructura FIFO que agrega elementos en un extremo y los retira por el otro.",
+    "example": "Atender A antes que B si A llegó primero.",
+    "work": "Un servicio ordena solicitudes de impresión.",
+    "related": [
+      "pila",
+      "lista-enlazada"
+    ]
+  },
+  {
+    "id": "lista-enlazada",
+    "title": "Lista enlazada",
+    "plain": "Una cadena en la que cada elemento señala al siguiente.",
+    "technical": "Colección formada por nodos con un dato y referencias a otros nodos.",
+    "example": "Insertar X entre A y B actualizando sus enlaces.",
+    "work": "Una cola con referencias a inicio y fin puede añadir trabajos sin desplazar los existentes.",
+    "related": [
+      "lista",
+      "cola"
+    ]
+  },
+  {
+    "id": "arbol",
+    "title": "Árbol",
+    "plain": "Una forma de organizar datos jerárquicos.",
+    "technical": "Estructura sin ciclos en la que cada nodo de un árbol enraizado, salvo la raíz, tiene un padre.",
+    "example": "Organizar categorías y subcategorías de un catálogo.",
+    "work": "Una interfaz muestra la estructura de carpetas de un proyecto.",
+    "related": [
+      "grafo"
+    ]
+  },
+  {
+    "id": "grafo",
+    "title": "Grafo",
+    "plain": "Un conjunto de puntos conectados.",
+    "technical": "Estructura que modela vértices y aristas, que pueden ser dirigidas o no dirigidas.",
+    "example": "Representar estaciones y conexiones de tren.",
+    "work": "Un equipo modela dependencias entre tareas antes de planificar entregas.",
+    "related": [
+      "arbol",
+      "conjunto"
+    ]
+  },
+  {
+    "id": "busqueda-binaria",
+    "title": "Búsqueda binaria",
+    "plain": "Una búsqueda que reduce a la mitad el tramo pendiente.",
+    "technical": "Algoritmo que compara con una posición central en una secuencia ordenada y actualiza los límites del intervalo.",
+    "example": "Buscar 15 en [3, 7, 10, 15, 21] después de descartar los valores hasta 10.",
+    "work": "Consultar repetidamente un catálogo ya ordenado.",
+    "related": [
+      "algoritmo",
+      "arreglo",
+      "big-o"
+    ]
+  },
+  {
+    "id": "ordenamiento",
+    "title": "Ordenamiento",
+    "plain": "Reorganizar elementos según una regla.",
+    "technical": "Proceso que permuta una secuencia de modo que sus claves respeten el orden definido por una comparación.",
+    "example": "Organizar pedidos por fecha y número de pedido.",
+    "work": "Preparar un informe cuyo orden debe ser reproducible.",
+    "related": [
+      "algoritmo",
+      "big-o"
+    ]
+  },
+  {
+    "id": "recursividad",
+    "title": "Recursividad",
+    "plain": "Resolver algo aplicando la misma idea a una parte más pequeña.",
+    "technical": "Técnica en la que una función vuelve a invocarse y alcanza un caso base mediante llamadas sucesivas.",
+    "example": "Sumar 3, 2 y 1 reduciendo n hasta cero.",
+    "work": "Procesar las subcarpetas de una jerarquía.",
+    "related": [
+      "funcion",
+      "pila",
+      "arbol"
+    ]
+  },
+  {
+    "id": "big-o",
+    "title": "Big O",
+    "plain": "Una forma de describir cómo puede crecer un coste.",
+    "technical": "Notación que acota el crecimiento asintótico de una función hasta un factor constante.",
+    "example": "Un recorrido simple ejecuta O(n) operaciones.",
+    "work": "Comparar alternativas antes de medir un proceso con datos grandes.",
+    "related": [
+      "complejidad-temporal",
+      "complejidad-espacial"
+    ]
+  },
+  {
+    "id": "complejidad-temporal",
+    "title": "Complejidad temporal",
+    "plain": "Cómo cambia la cantidad de trabajo al crecer la entrada.",
+    "technical": "Función del tamaño de la entrada que describe el crecimiento del número de operaciones en un modelo de coste.",
+    "example": "Recorrer n filas realiza n visitas.",
+    "work": "Elegir entre inspeccionar cada fila y consultar un índice.",
+    "related": [
+      "big-o",
+      "complejidad-espacial"
+    ]
+  },
+  {
+    "id": "complejidad-espacial",
+    "title": "Complejidad espacial",
+    "plain": "Cómo aumenta la memoria necesaria al procesar más datos.",
+    "technical": "Función que describe el crecimiento del espacio utilizado. Es auxiliar cuando excluye los propios datos de entrada.",
+    "example": "Una copia de n elementos necesita O(n) espacio adicional.",
+    "work": "Evaluar cuántas entradas puede conservar un índice en memoria.",
+    "related": [
+      "big-o",
+      "complejidad-temporal"
+    ]
+  },
+  {
+    "id": "procedimiento",
+    "title": "Procedimiento",
+    "plain": "Un bloque de instrucciones con nombre que realiza una tarea.",
+    "technical": "Subrutina invocable que puede recibir parámetros y, según el lenguaje, ejecutar acciones sin devolver un valor.",
+    "example": "Confirmar un pedido y mostrar su cantidad.",
+    "work": "Organizar la validación por separado de la presentación.",
+    "related": [
+      "funcion",
+      "bucle"
+    ]
+  },
+  {
+    "id": "objeto",
+    "title": "Objeto",
+    "plain": "Una entidad que reúne datos y operaciones.",
+    "technical": "Instancia con estado y comportamiento, según el modelo de objetos del lenguaje.",
+    "example": "Un pedido conserva su estado y puede confirmarse.",
+    "work": "Representar las reglas de transición de un pedido.",
+    "related": [
+      "encapsulamiento"
+    ]
+  },
+  {
+    "id": "encapsulamiento",
+    "title": "Encapsulamiento",
+    "plain": "Una forma de controlar el acceso a los detalles internos.",
+    "technical": "Diseño que protege el estado y expone operaciones con las que se mantienen sus reglas.",
+    "example": "Cambiar el estado únicamente con confirmar().",
+    "work": "Mantener las reglas de pedidos en el modelo de dominio.",
+    "related": [
+      "objeto"
+    ]
+  },
+  {
+    "id": "funcion-pura",
+    "title": "Función pura",
+    "plain": "Una función que usa sus entradas y no cambia nada fuera de ella.",
+    "technical": "Función determinista sin efectos secundarios observables.",
+    "example": "Calcular un subtotal con precio y cantidad.",
+    "work": "Probar el cálculo sin acceder a una base de datos.",
+    "related": [
+      "funcion",
+      "declarativa"
+    ]
+  },
+  {
+    "id": "declarativa",
+    "title": "Programación declarativa",
+    "plain": "Describir el resultado que se desea.",
+    "technical": "Estilo que especifica qué resultado obtener y abstrae detalles de control del procedimiento.",
+    "example": "Solicitar la suma de los pedidos confirmados con SQL.",
+    "work": "Expresar el criterio de un reporte.",
+    "related": [
+      "funcion-pura",
+      "algoritmo"
+    ]
+  },
+  {
+    "id": "evento",
+    "title": "Evento",
+    "plain": "Un aviso de algo que ocurrió.",
+    "technical": "Representación de un cambio o interacción que puede entregarse a manejadores registrados.",
+    "example": "Emitir PedidoConfirmado con el id del pedido.",
+    "work": "Comunicar un cambio a partes interesadas de una aplicación.",
+    "related": [
+      "manejador",
+      "asincronia"
+    ]
+  },
+  {
+    "id": "manejador",
+    "title": "Manejador de eventos",
+    "plain": "Una función que reacciona cuando llega un aviso.",
+    "technical": "Función registrada para responder a un evento y procesar sus datos.",
+    "example": "Registrar actividad al recibir PedidoConfirmado.",
+    "work": "Actualizar el panel cuando cambia un pedido.",
+    "related": [
+      "evento",
+      "funcion"
+    ]
+  },
+  {
+    "id": "asincronia",
+    "title": "Asincronía",
+    "plain": "Una forma de esperar un resultado sin detener todo el programa.",
+    "technical": "Modelo en el que una operación puede completarse después y su resultado se procesa mediante un mecanismo como una promesa o una continuación.",
+    "example": "Esperar respuesta de una API mientras la interfaz atiende otros eventos.",
+    "work": "Mantener la interfaz disponible durante una consulta.",
+    "related": [
+      "evento",
+      "api"
+    ]
+  },
+  {
+    "id": "clase",
+    "title": "Clase",
+    "plain": "Una definición para crear objetos con datos y operaciones comunes.",
+    "technical": "Tipo o plantilla que declara el estado y el comportamiento de sus instancias.",
+    "example": "Pedido define id, estado y descripcion().",
+    "work": "Un sistema representa las reglas de un pedido mediante una clase de dominio.",
+    "related": [
+      "objeto",
+      "constructor"
+    ]
+  },
+  {
+    "id": "constructor",
+    "title": "Constructor",
+    "plain": "La operación que prepara un objeto al crearlo.",
+    "technical": "Mecanismo de inicialización que establece los valores necesarios para una instancia válida.",
+    "example": "Crear un pedido pendiente con un identificador.",
+    "work": "Rechazar un código vacío antes de registrar un pedido.",
+    "related": [
+      "clase"
+    ]
+  },
+  {
+    "id": "abstraccion",
+    "title": "Abstracción",
+    "plain": "Mostrar las operaciones necesarias conservando los detalles internos aparte.",
+    "technical": "Modelado de una entidad mediante las características relevantes para el uso previsto.",
+    "example": "Ofrecer confirmar() como operación de un pedido.",
+    "work": "Un controlador confirma pedidos usando el contrato del dominio.",
+    "related": [
+      "encapsulamiento",
+      "interfaz"
+    ]
+  },
+  {
+    "id": "herencia",
+    "title": "Herencia",
+    "plain": "Definir un tipo nuevo a partir de otro.",
+    "technical": "Relación entre tipos que permite especializar un tipo base y reutilizar los miembros definidos por el lenguaje.",
+    "example": "Retiro especializa Entrega.",
+    "work": "Representar variantes de entrega que respetan el mismo contrato.",
+    "related": [
+      "clase",
+      "polimorfismo",
+      "composicion"
+    ]
+  },
+  {
+    "id": "polimorfismo",
+    "title": "Polimorfismo",
+    "plain": "Usar una misma operación con variantes que reaccionan de modo distinto.",
+    "technical": "Capacidad de usar distintos tipos mediante una operación o contrato común.",
+    "example": "Llamar costo() para retiro y reparto.",
+    "work": "Probar varias formas de entrega con el mismo cálculo de total.",
+    "related": [
+      "herencia",
+      "interfaz"
+    ]
+  },
+  {
+    "id": "clase-abstracta",
+    "title": "Clase abstracta",
+    "plain": "Una clase base pensada para que otras completen su comportamiento.",
+    "technical": "Clase que no se instancia directamente y puede declarar operaciones abstractas y concretas.",
+    "example": "Entrega declara costo() para sus variantes.",
+    "work": "Compartir inicialización o reglas entre especializaciones.",
+    "related": [
+      "clase",
+      "interfaz"
+    ]
+  },
+  {
+    "id": "interfaz",
+    "title": "Interfaz de programación orientada a objetos",
+    "plain": "Un contrato de operaciones que diferentes objetos pueden cumplir.",
+    "technical": "Tipo o contrato que especifica miembros disponibles para sus consumidores.",
+    "example": "Notificador define enviar(mensaje).",
+    "work": "Cambiar el medio de notificación sin cambiar el flujo del pedido.",
+    "related": [
+      "abstraccion",
+      "polimorfismo"
+    ]
+  },
+  {
+    "id": "asociacion",
+    "title": "Asociación",
+    "plain": "Una relación entre objetos.",
+    "technical": "Vínculo que representa una conexión entre instancias del modelo.",
+    "example": "Un pedido referencia a un cliente.",
+    "work": "Consultar los pedidos de un cliente.",
+    "related": [
+      "agregacion",
+      "composicion"
+    ]
+  },
+  {
+    "id": "agregacion",
+    "title": "Agregación",
+    "plain": "Agrupar partes que pueden existir por separado.",
+    "technical": "Relación de todo y parte sin propiedad exclusiva del ciclo de vida.",
+    "example": "Un lote agrupa pedidos existentes.",
+    "work": "Mover un pedido a otro lote de envíos.",
+    "related": [
+      "asociacion",
+      "composicion"
+    ]
+  },
+  {
+    "id": "composicion",
+    "title": "Composición",
+    "plain": "Construir un objeto a partir de partes cuya vida gestiona.",
+    "technical": "Relación fuerte de todo y parte en la que el dueño controla las partes del modelo.",
+    "example": "Un pedido contiene líneas que le pertenecen.",
+    "work": "Guardar un pedido y sus líneas como una unidad.",
+    "related": [
+      "asociacion",
+      "herencia"
+    ]
+  },
+  {
+    "id": "requisito",
+    "title": "Requisito",
+    "plain": "Una necesidad que el sistema debe cubrir.",
+    "technical": "Condición o capacidad que se espera del sistema y que orienta el diseño.",
+    "example": "Registrar salidas de inventario válidas.",
+    "work": "Un ticket describe el problema que un cambio debe resolver.",
+    "related": [
+      "criterio-aceptacion"
+    ]
+  },
+  {
+    "id": "criterio-aceptacion",
+    "title": "Criterio de aceptación",
+    "plain": "Una condición concreta para comprobar que algo quedó bien.",
+    "technical": "Condición observable que una entrega debe satisfacer para ser aceptada.",
+    "example": "Aceptar una salida de ocho unidades si hay ocho disponibles.",
+    "work": "El equipo acuerda ejemplos antes de desarrollar un cambio.",
+    "related": [
+      "requisito",
+      "caso-prueba"
+    ]
+  },
+  {
+    "id": "descomposicion",
+    "title": "Descomposición de problemas",
+    "plain": "Dividir un problema en partes manejables.",
+    "technical": "Separar un problema en tareas con responsabilidades y entradas definidas.",
+    "example": "Separar la lectura de una solicitud del cálculo de existencias.",
+    "work": "Un equipo prueba las reglas de negocio sin abrir la interfaz.",
+    "related": [
+      "abstraccion",
+      "algoritmo"
+    ]
+  },
+  {
+    "id": "caso-prueba",
+    "title": "Caso de prueba",
+    "plain": "Un ejemplo que sirve para comprobar un resultado.",
+    "technical": "Conjunto de datos de entrada, condiciones y resultados esperados para verificar un comportamiento.",
+    "example": "Con stock 8 y cantidad 9, quedan 8 y se rechaza.",
+    "work": "Una corrección incluye un caso que reproducía el fallo.",
+    "related": [
+      "criterio-aceptacion",
+      "caso-limite"
+    ]
+  },
+  {
+    "id": "caso-limite",
+    "title": "Caso límite",
+    "plain": "Un ejemplo en el borde donde cambia una regla.",
+    "technical": "Caso que verifica un valor extremo o una frontera entre comportamientos.",
+    "example": "Solicitar exactamente todas las unidades disponibles.",
+    "work": "El equipo prueba valores justo antes, en y después del umbral.",
+    "related": [
+      "caso-prueba",
+      "condicional"
+    ]
+  },
+  {
+    "id": "depuracion",
+    "title": "Depuración",
+    "plain": "Investigar por qué un programa dio un resultado inesperado.",
+    "technical": "Proceso de reproducir un fallo, aislar su causa y verificar una corrección.",
+    "example": "Comparar los valores usados en una condición que rechaza un pedido válido.",
+    "work": "Documentar los pasos de reproducción y repetir las pruebas al corregir.",
+    "related": [
+      "bug",
+      "caso-prueba"
+    ]
+  }
+]

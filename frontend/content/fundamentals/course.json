@@ -1,0 +1,664 @@
+{
+  "id": "fundamentos",
+  "title": "Fundamentos de programación",
+  "description": "Desarrolla el pensamiento lógico y aprende a diseñar soluciones antes de escribir código.",
+  "levels": [
+    "beginner"
+  ],
+  "prerequisites": [],
+  "modules": [
+    {
+      "id": "introduccion",
+      "title": "Introducción a la programación",
+      "level": "beginner",
+      "topics": [
+        "Qué es programar",
+        "Qué es un programa",
+        "Qué es el software",
+        "Cómo funciona una computadora",
+        "Cómo funciona un programa",
+        "Qué es un algoritmo",
+        "Código fuente",
+        "Código máquina",
+        "Compiladores",
+        "Intérpretes",
+        "Lenguajes de alto y bajo nivel",
+        "Compilación e interpretación",
+        "Pseudocódigo",
+        "Diagramas de flujo",
+        "Entrada, procesamiento y salida",
+        "Cómo analizar un problema antes de escribir código"
+      ],
+      "lessons": [
+        {
+          "id": "fundamentos-que-es-programar",
+          "title": "Qué significa programar",
+          "level": "beginner",
+          "estimatedMinutes": 12,
+          "contentFile": "introduccion/que-es-programar.md",
+          "exercise": {
+            "prompt": "Una tienda vende 4 cuadernos de 75 pesos. Identifica las dos entradas y calcula lo que mostrará el programa.",
+            "hint": "Multiplica el precio de una unidad por el número de unidades.",
+            "solution": "Las entradas son precio 75 y cantidad 4. La salida es 300 pesos."
+          }
+        },
+        {
+          "id": "fundamentos-algoritmos",
+          "title": "Algoritmos y pseudocódigo",
+          "level": "beginner",
+          "estimatedMinutes": 12,
+          "contentFile": "introduccion/algoritmos.md",
+          "exercise": {
+            "prompt": "Diseña una regla con pseudocódigo para envío gratis a partir de 1000 pesos. Comprueba qué pasa con 999, 1000 y 1001.",
+            "hint": "El valor 1000 pertenece al grupo que recibe el beneficio.",
+            "solution": "Si el total es mayor o igual a 1000, el envío es gratis. Para 999 se cobra envío. Para 1000 y 1001 es gratis."
+          }
+        },
+        {
+          "id": "fundamentos-entrada-proceso-salida",
+          "title": "Entrada, procesamiento y salida",
+          "level": "beginner",
+          "estimatedMinutes": 12,
+          "contentFile": "introduccion/entrada-proceso-salida.md",
+          "exercise": {
+            "prompt": "Sigue el algoritmo para 59, 60 y 61 minutos. ¿Qué entrada rechazarías?",
+            "hint": "Cada grupo completo tiene 60 minutos.",
+            "solution": "59 da 0 horas y 59 minutos. 60 da 1 hora y 0 minutos. 61 da 1 hora y 1 minuto. Rechaza un valor negativo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "logica",
+      "title": "Lógica de programación",
+      "level": "beginner",
+      "topics": [
+        "Tipos de datos",
+        "Operadores aritméticos",
+        "Operadores relacionales",
+        "Operadores lógicos",
+        "Procedimientos",
+        "Parámetros",
+        "Ámbito de las variables",
+        "Conversión de tipos",
+        "Validación de datos",
+        "Manejo de errores",
+        "Resolución de problemas"
+      ],
+      "lessons": [
+        {
+          "id": "fundamentos-logica-variables",
+          "title": "Variables y constantes",
+          "level": "beginner",
+          "estimatedMinutes": 14,
+          "contentFile": "logica/variables.md",
+          "terms": [
+            "variable"
+          ],
+          "exercise": {
+            "prompt": "Una sala con capacidad 40 tiene 18 plazas ocupadas. Llegan 7 personas y salen 5. Calcula cuántas plazas quedan.",
+            "hint": "Actualiza el contador dos veces antes de restar.",
+            "solution": "El contador pasa de 18 a 25 y luego a 20. Quedan 20 plazas."
+          }
+        },
+        {
+          "id": "fundamentos-logica-condicionales",
+          "title": "Decisiones con condicionales",
+          "level": "beginner",
+          "estimatedMinutes": 14,
+          "contentFile": "logica/condicionales.md",
+          "terms": [
+            "condicional",
+            "bug"
+          ],
+          "exercise": {
+            "prompt": "Para existencias de 8, predice qué se muestra con -2, 1, 8 y 9.",
+            "hint": "Comprueba las condiciones en el orden en que aparecen.",
+            "solution": "-2 se rechaza por cantidad inválida. 1 y 8 se aceptan. 9 se rechaza por existencias insuficientes."
+          }
+        },
+        {
+          "id": "fundamentos-logica-bucles",
+          "title": "Repetición con bucles",
+          "level": "beginner",
+          "estimatedMinutes": 14,
+          "contentFile": "logica/bucles.md",
+          "terms": [
+            "bucle",
+            "variable"
+          ],
+          "exercise": {
+            "prompt": "Simula un acumulador para los importes 70, 25 y 105. Muestra el total en cada vuelta y el resultado para una lista vacía.",
+            "hint": "Empieza en cero y agrega un solo importe por vuelta.",
+            "solution": "Los resultados parciales son 70, 95 y 200. Para una lista vacía devuelve 0."
+          }
+        },
+        {
+          "id": "fundamentos-logica-funciones",
+          "title": "Entradas y resultados de una función",
+          "level": "beginner",
+          "estimatedMinutes": 14,
+          "contentFile": "logica/funciones.md",
+          "terms": [
+            "funcion",
+            "variable"
+          ],
+          "exercise": {
+            "prompt": "Usa subtotal para dos productos a 230 pesos y cuatro a 60. Calcula cuánto devuelve cada llamada y cuánto suman.",
+            "hint": "Escribe los argumentos en el orden precio, cantidad.",
+            "solution": "subtotal(230, 2) devuelve 460 y subtotal(60, 4) devuelve 240. La suma es 700."
+          }
+        }
+      ]
+    },
+    {
+      "id": "module-03",
+      "title": "Estructuras de datos",
+      "level": "beginner",
+      "topics": [],
+      "lessons": [
+        {
+          "id": "fundamentos-estructuras-arreglos-listas",
+          "title": "Arreglos y listas",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "estructuras/arreglos-listas.md",
+          "terms": [
+            "arreglo",
+            "lista"
+          ],
+          "exercise": {
+            "prompt": "En una lista [12, 40, 18], cambia el segundo valor a 45, agrega 21 al final y señala el índice del último valor.",
+            "hint": "El segundo valor está en la posición 1 cuando se comienza a contar desde cero.",
+            "solution": "La lista queda [12, 45, 18, 21]. El último índice es 3."
+          }
+        },
+        {
+          "id": "fundamentos-estructuras-matrices",
+          "title": "Matrices y coordenadas",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "estructuras/matrices.md",
+          "terms": [
+            "matriz",
+            "arreglo"
+          ],
+          "exercise": {
+            "prompt": "En [[4, 8], [3, 7]], recupera el 3, cambia el 8 por 9 y escribe la matriz final.",
+            "hint": "El primer índice identifica la fila. El segundo identifica la columna.",
+            "solution": "El 3 está en [1][0]. El 8 está en [0][1]. La matriz final es [[4, 9], [3, 7]]."
+          }
+        },
+        {
+          "id": "fundamentos-estructuras-diccionarios-conjuntos",
+          "title": "Diccionarios, conjuntos y tablas hash",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "estructuras/diccionarios-conjuntos.md",
+          "terms": [
+            "diccionario",
+            "conjunto",
+            "tabla-hash"
+          ],
+          "exercise": {
+            "prompt": "Para los códigos X, Y, X, Z e Y, identifica los códigos únicos y construye un diccionario con la frecuencia de cada uno.",
+            "hint": "En el conjunto se agrega cada código una vez. En el diccionario se incrementa su contador cada vez que aparece.",
+            "solution": "El conjunto contiene X, Y y Z. El diccionario contiene X → 2, Y → 2 y Z → 1."
+          }
+        },
+        {
+          "id": "fundamentos-estructuras-pilas-colas",
+          "title": "Pilas y colas",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "estructuras/pilas-colas.md",
+          "terms": [
+            "pila",
+            "cola"
+          ],
+          "exercise": {
+            "prompt": "Agrega D a ambas estructuras después de la primera extracción. Indica las próximas dos salidas de cada una.",
+            "hint": "En la pila D queda arriba. En la cola D queda detrás de los elementos que esperan.",
+            "solution": "La pila entrega D y B. La cola entrega B y C."
+          }
+        },
+        {
+          "id": "fundamentos-estructuras-listas-enlazadas",
+          "title": "Listas enlazadas",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "estructuras/listas-enlazadas.md",
+          "terms": [
+            "lista-enlazada",
+            "lista"
+          ],
+          "exercise": {
+            "prompt": "Partiendo de A → X → B → C, elimina X cambiando una referencia. ¿Qué resultado obtienes?",
+            "hint": "Haz que el nodo anterior a X apunte al nodo que sigue a X.",
+            "solution": "Asigna A.siguiente = X.siguiente. El recorrido queda A, B, C."
+          }
+        },
+        {
+          "id": "fundamentos-estructuras-arboles",
+          "title": "Árboles y jerarquías",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "estructuras/arboles.md",
+          "terms": [
+            "arbol",
+            "grafo"
+          ],
+          "exercise": {
+            "prompt": "Agrega Acuarelas bajo Arte. Identifica las hojas resultantes y escribe el camino desde la raíz a Acuarelas.",
+            "hint": "Una categoría interna puede tener varios hijos. El camino incluye la raíz y el padre directo.",
+            "solution": "Las hojas son Cuadernos, Lápices, Pintura y Acuarelas. El camino es Catálogo → Arte → Acuarelas."
+          }
+        },
+        {
+          "id": "fundamentos-estructuras-grafos",
+          "title": "Grafos y conexiones",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "estructuras/grafos.md",
+          "terms": [
+            "grafo",
+            "arbol",
+            "conjunto"
+          ],
+          "exercise": {
+            "prompt": "¿Puede Terminal llegar a Centro en este grafo? Agrega una sola arista que lo permita e identifica un ciclo nuevo.",
+            "hint": "Terminal necesita al menos una salida. Este ya tiene conexión hacia Centro.",
+            "solution": "Originalmente Terminal no tiene salida. Al agregar Terminal → Este, se puede llegar a Centro y aparece el ciclo Este → Terminal → Este."
+          }
+        }
+      ]
+    },
+    {
+      "id": "module-04",
+      "title": "Algoritmos",
+      "level": "beginner",
+      "topics": [],
+      "lessons": [
+        {
+          "id": "fundamentos-algoritmos-busquedas",
+          "title": "Búsqueda lineal y búsqueda binaria",
+          "level": "beginner",
+          "estimatedMinutes": 16,
+          "contentFile": "algoritmos/busquedas.md",
+          "terms": [
+            "busqueda-binaria",
+            "arreglo"
+          ],
+          "exercise": {
+            "prompt": "Busca 8 en [2, 4, 6, 8, 10, 12, 14]. Luego busca 5. Anota los valores centrales en cada caso.",
+            "hint": "Para 5, compara primero con el 8 y conserva únicamente los elementos que están a su izquierda.",
+            "solution": "Para 8 se inspecciona 8 y se devuelve el índice 3. Para 5 se inspecciona 8, luego 4 y luego 6. El intervalo queda vacío y se devuelve -1."
+          }
+        },
+        {
+          "id": "fundamentos-algoritmos-ordenamientos-elementales",
+          "title": "Burbuja, selección e inserción",
+          "level": "beginner",
+          "estimatedMinutes": 16,
+          "contentFile": "algoritmos/ordenamientos-elementales.md",
+          "terms": [
+            "ordenamiento",
+            "complejidad-temporal"
+          ],
+          "exercise": {
+            "prompt": "En [4, 1, 3, 2], simula la primera pasada de burbuja y de selección, y las dos primeras inserciones.",
+            "hint": "En burbuja comienza con el par 4 y 1. En selección busca el mínimo de toda la lista. En inserción comienza con [4] como prefijo.",
+            "solution": "Burbuja deja [1, 3, 2, 4]. Selección deja [1, 4, 3, 2]. Inserción deja [1, 4, 3, 2] tras insertar 1 y [1, 3, 4, 2] tras insertar 3."
+          }
+        },
+        {
+          "id": "fundamentos-algoritmos-recursividad",
+          "title": "Recursividad y casos base",
+          "level": "beginner",
+          "estimatedMinutes": 16,
+          "contentFile": "algoritmos/recursividad.md",
+          "terms": [
+            "recursividad",
+            "pila"
+          ],
+          "exercise": {
+            "prompt": "Sigue sumaHasta(4) hasta el caso base. ¿Por qué hay que rechazar n = -1 con este algoritmo?",
+            "hint": "Cada llamada resta uno. Comprueba si empezando en -1 puedes alcanzar cero.",
+            "solution": "Las llamadas son 4, 3, 2, 1 y 0. Al regresar se obtienen 0, 1, 3, 6 y 10. Desde -1, restar uno aleja el valor de cero, así que el caso base nunca se alcanza."
+          }
+        },
+        {
+          "id": "fundamentos-algoritmos-merge-sort",
+          "title": "Merge Sort y combinación de listas",
+          "level": "beginner",
+          "estimatedMinutes": 16,
+          "contentFile": "algoritmos/merge-sort.md",
+          "terms": [
+            "ordenamiento",
+            "recursividad",
+            "big-o"
+          ],
+          "exercise": {
+            "prompt": "Combina [1, 6, 9] y [2, 6, 8]. Identifica cuál de los dos 6 sale primero en la versión estable.",
+            "hint": "Cuando los candidatos tienen la misma clave, toma el del segmento izquierdo.",
+            "solution": "El resultado es [1, 2, 6, 6, 8, 9]. El 6 de la izquierda sale primero."
+          }
+        },
+        {
+          "id": "fundamentos-algoritmos-quick-sort",
+          "title": "Quick Sort y particiones",
+          "level": "beginner",
+          "estimatedMinutes": 16,
+          "contentFile": "algoritmos/quick-sort.md",
+          "terms": [
+            "ordenamiento",
+            "recursividad",
+            "big-o"
+          ],
+          "exercise": {
+            "prompt": "Particiona [9, 1, 5, 3, 5] con pivote 5. Escribe los tres grupos y el resultado tras ordenarlos.",
+            "hint": "Coloca los dos 5 en el grupo de iguales.",
+            "solution": "Menores [1, 3], iguales [5, 5] y mayores [9]. El resultado es [1, 3, 5, 5, 9]."
+          }
+        },
+        {
+          "id": "fundamentos-algoritmos-costes",
+          "title": "Complejidad temporal, espacial y Big O",
+          "level": "beginner",
+          "estimatedMinutes": 16,
+          "contentFile": "algoritmos/costes.md",
+          "terms": [
+            "big-o",
+            "complejidad-temporal",
+            "complejidad-espacial",
+            "conjunto"
+          ],
+          "exercise": {
+            "prompt": "Se necesita detectar ids duplicados al leer hasta 10 000 registros. Describe cómo hacerlo con un conjunto. ¿Qué ocurre si el archivo no contiene duplicados?",
+            "hint": "Consulta si el identificador ya existe antes de agregarlo.",
+            "solution": "Si el id está en el conjunto, hay un duplicado. Si no, se agrega y se continúa. Si todos son distintos, se leen los 10 000 registros y el conjunto acaba con los 10 000 ids."
+          }
+        }
+      ]
+    },
+    {
+      "id": "module-05",
+      "title": "Paradigmas de programación",
+      "level": "beginner",
+      "topics": [],
+      "lessons": [
+        {
+          "id": "fundamentos-paradigmas-estructurada-procedural",
+          "title": "Programación estructurada y procedural",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "paradigmas/estructurada-procedural.md",
+          "terms": [
+            "procedimiento",
+            "condicional",
+            "bucle"
+          ],
+          "exercise": {
+            "prompt": "Predice la salida para [1, 4] y para []. ¿Qué validación agregarías si un pedido debe tener al menos un artículo?",
+            "hint": "Una lista vacía ejecuta el cuerpo del bucle cero veces.",
+            "solution": "[1, 4] confirma 5 unidades y [] confirma 0. Para rechazar un pedido vacío, comprueba que la longitud sea mayor que cero antes del bucle."
+          }
+        },
+        {
+          "id": "fundamentos-paradigmas-objetos",
+          "title": "Programación orientada a objetos",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "paradigmas/objetos.md",
+          "terms": [
+            "objeto",
+            "encapsulamiento",
+            "api"
+          ],
+          "exercise": {
+            "prompt": "Crea dos pedidos, A y B. Ejecuta A.confirmar() dos veces y B.confirmar() una vez. Predice los resultados.",
+            "hint": "Cada instancia tiene su propio estado.",
+            "solution": "Los resultados son verdadero, falso y verdadero. La segunda llamada sobre A encuentra un pedido confirmado. La primera sobre B encuentra un pedido pendiente."
+          }
+        },
+        {
+          "id": "fundamentos-paradigmas-funcional-declarativa",
+          "title": "Programación funcional y declarativa",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "paradigmas/funcional-declarativa.md",
+          "terms": [
+            "funcion-pura",
+            "declarativa",
+            "funcion"
+          ],
+          "exercise": {
+            "prompt": "Agrega un pedido pendiente de 50 y un confirmado de 90. Predice la lista de importes y el total. ¿Qué devolvería la reducción si ninguno estuviera confirmado?",
+            "hint": "Filtra antes de obtener los importes. Usa 0 como valor inicial de la reducción.",
+            "solution": "Los importes son [450, 160, 90] y el total es 700. Sin confirmados se reduce una lista vacía y se obtiene 0."
+          }
+        },
+        {
+          "id": "fundamentos-paradigmas-eventos",
+          "title": "Programación orientada a eventos",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "paradigmas/eventos.md",
+          "terms": [
+            "evento",
+            "manejador",
+            "funcion"
+          ],
+          "exercise": {
+            "prompt": "¿Qué ocurre si registras los dos manejadores y no emites el evento? Diseña otro manejador que use el id sin depender del panel.",
+            "hint": "El registro describe qué hacer en el futuro. La emisión activa la respuesta.",
+            "solution": "El registro por sí solo no ejecuta los manejadores. Otro manejador podría agregar el id a un historial de confirmaciones."
+          }
+        },
+        {
+          "id": "fundamentos-paradigmas-asincronia",
+          "title": "Programación asíncrona",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "paradigmas/asincronia.md",
+          "terms": [
+            "asincronia",
+            "evento",
+            "api"
+          ],
+          "exercise": {
+            "prompt": "Predice los mensajes cuando el pedido 42 llega con estado confirmado y cuando la consulta falla. ¿En qué caminos debe reactivarse el botón?",
+            "hint": "El mensaje «Cargando» aparece antes de conocer el resultado. La interfaz debe recuperarse también si hay un error.",
+            "solution": "En el éxito aparece «Cargando» y luego «confirmado». En el fallo aparece «Cargando» y luego «No se pudo cargar el pedido». El botón se reactiva en ambos caminos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "module-06",
+      "title": "Programación orientada a objetos",
+      "level": "beginner",
+      "topics": [],
+      "lessons": [
+        {
+          "id": "fundamentos-poo-clases-instancias",
+          "title": "Clases, objetos y constructores",
+          "level": "beginner",
+          "estimatedMinutes": 17,
+          "contentFile": "poo/clases-instancias.md",
+          "terms": [
+            "clase",
+            "objeto",
+            "constructor"
+          ],
+          "exercise": {
+            "prompt": "Crea un tercer pedido con id A-14 y predice las tres descripciones. ¿Qué atributo comparten en valor al inicio?",
+            "hint": "Cada llamada al constructor recibe su propio código.",
+            "solution": "Las descripciones son A-12 / pendiente, A-13 / pendiente y A-14 / pendiente. Los tres estados empiezan en pendiente."
+          }
+        },
+        {
+          "id": "fundamentos-poo-encapsulamiento",
+          "title": "Encapsulamiento y abstracción",
+          "level": "beginner",
+          "estimatedMinutes": 17,
+          "contentFile": "poo/encapsulamiento.md",
+          "terms": [
+            "encapsulamiento",
+            "abstraccion",
+            "objeto"
+          ],
+          "exercise": {
+            "prompt": "Predice el resultado de dos llamadas a confirmar para un pedido de cero unidades y otro de tres. Propón una regla para evitar que una cantidad negativa llegue al objeto.",
+            "hint": "Cada llamada parte del estado dejado por la anterior. El constructor puede validar datos iniciales.",
+            "solution": "Con cero unidades ambas llamadas devuelven falso. Con tres devuelven verdadero y falso. El constructor puede rechazar cantidades menores que cero antes de inicializar el pedido."
+          }
+        },
+        {
+          "id": "fundamentos-poo-herencia-polimorfismo",
+          "title": "Herencia y polimorfismo",
+          "level": "beginner",
+          "estimatedMinutes": 17,
+          "contentFile": "poo/herencia-polimorfismo.md",
+          "terms": [
+            "herencia",
+            "polimorfismo",
+            "clase-abstracta"
+          ],
+          "exercise": {
+            "prompt": "Añade una entrega exprés con coste 250. ¿Cuánto devuelve totalConEntrega con subtotal 700? ¿Qué función existente necesita cambiar?",
+            "hint": "La variante solo debe cumplir la operación costo().",
+            "solution": "La subclase devuelve 250 y el total es 950. totalConEntrega puede conservarse porque llama a costo() mediante el contrato común."
+          }
+        },
+        {
+          "id": "fundamentos-poo-interfaces",
+          "title": "Interfaces y clases abstractas",
+          "level": "beginner",
+          "estimatedMinutes": 17,
+          "contentFile": "poo/interfaces.md",
+          "terms": [
+            "interfaz",
+            "clase-abstracta",
+            "polimorfismo"
+          ],
+          "exercise": {
+            "prompt": "Diseña una segunda implementación que muestre el aviso en pantalla. Predice qué recibe al llamar a avisarConfirmacion con A-13.",
+            "hint": "La implementación debe ofrecer enviar(mensaje). El procedimiento construye el texto antes de invocarla.",
+            "solution": "La clase AvisoEnPantalla implementa enviar(mensaje) mostrando el parámetro. Recibe «Pedido confirmado A-13»."
+          }
+        },
+        {
+          "id": "fundamentos-poo-relaciones",
+          "title": "Asociación, agregación y composición",
+          "level": "beginner",
+          "estimatedMinutes": 17,
+          "contentFile": "poo/relaciones.md",
+          "terms": [
+            "asociacion",
+            "agregacion",
+            "composicion",
+            "herencia"
+          ],
+          "exercise": {
+            "prompt": "Si se elimina un lote de envíos, ¿qué objetos se conservan? Si se elimina un pedido, ¿qué sucede con sus líneas y con el cliente según este modelo?",
+            "hint": "Aplica las reglas de propiedad y ciclo de vida descritas en el ejemplo.",
+            "solution": "Eliminar un lote conserva los pedidos. Eliminar un pedido elimina sus líneas en este modelo y conserva al cliente."
+          }
+        }
+      ]
+    },
+    {
+      "id": "module-07",
+      "title": "Pensamiento lógico y resolución de problemas",
+      "level": "beginner",
+      "topics": [],
+      "lessons": [
+        {
+          "id": "fundamentos-resolucion-requisitos",
+          "title": "Del requisito a los criterios de aceptación",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "resolucion/requisitos.md",
+          "terms": [
+            "requisito",
+            "criterio-aceptacion"
+          ],
+          "exercise": {
+            "prompt": "Redacta dos criterios para stock 5 con cantidades 5 y 0. Indica respuesta y stock final.",
+            "hint": "La igualdad es válida y el cero incumple la primera regla.",
+            "solution": "Con cantidad 5 se acepta y quedan 0. Con cantidad 0 se rechaza por cantidad inválida y quedan 5."
+          }
+        },
+        {
+          "id": "fundamentos-resolucion-descomposicion",
+          "title": "Descomposición, patrones y abstracción",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "resolucion/descomposicion.md",
+          "terms": [
+            "descomposicion",
+            "abstraccion",
+            "funcion-pura"
+          ],
+          "exercise": {
+            "prompt": "Un importador recibe código, nombre, cantidad y fecha. También consulta el stock. ¿Qué dos datos requiere el cálculo de salida? ¿Dónde se usaría el código?",
+            "hint": "Separa la búsqueda del producto de la decisión sobre unidades.",
+            "solution": "El cálculo requiere cantidad y stock. El código se utiliza al buscar el producto y puede incluirse en el informe."
+          }
+        },
+        {
+          "id": "fundamentos-resolucion-algoritmo",
+          "title": "Diseño y comprobación del algoritmo",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "resolucion/algoritmo.md",
+          "terms": [
+            "algoritmo",
+            "pseudocodigo",
+            "condicional"
+          ],
+          "exercise": {
+            "prompt": "Sigue la función para stock 0 y cantidades 0 y 1. Identifica la primera condición verdadera en cada caso.",
+            "hint": "Comprueba primero si la cantidad es válida. Solo después se compara con el stock.",
+            "solution": "Con 0, la primera condición da cantidad inválida y quedan 0. Con 1, la segunda da stock insuficiente y quedan 0."
+          }
+        },
+        {
+          "id": "fundamentos-resolucion-pruebas",
+          "title": "Casos de prueba y valores límite",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "resolucion/pruebas.md",
+          "terms": [
+            "caso-prueba",
+            "caso-limite",
+            "criterio-aceptacion"
+          ],
+          "exercise": {
+            "prompt": "Propón dos casos con stock 0. Agrega un caso que detecte si una cantidad negativa incrementa el stock.",
+            "hint": "Con stock 0 prueba la cantidad mínima válida y una inválida. Una resta de un número negativo subiría el stock.",
+            "solution": "Con stock 0 y cantidad 1 se rechaza por stock insuficiente. Con cantidad 0 se rechaza por cantidad inválida. Con stock 5 y cantidad -2 se rechaza por cantidad inválida y quedan 5."
+          }
+        },
+        {
+          "id": "fundamentos-resolucion-depuracion",
+          "title": "Interpretar fallos y depurar paso a paso",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "resolucion/depuracion.md",
+          "terms": [
+            "depuracion",
+            "bug",
+            "caso-prueba"
+          ],
+          "exercise": {
+            "prompt": "Si el sistema acepta 9 con stock 8, escribe el caso mínimo y di qué dos valores revisarías al entrar en la comparación.",
+            "hint": "Verifica que los datos utilizados por la condición coincidan con los datos del caso.",
+            "solution": "El caso es stock 8 y cantidad 9. Se espera stock insuficiente y restante 8. Inspecciona que la comparación reciba cantidad 9 y stock 8 antes de revisar el operador."
+          }
+        }
+      ]
+    }
+  ]
+}

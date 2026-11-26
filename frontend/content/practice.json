@@ -1,0 +1,213 @@
+{
+  "fundamentos-logica-variables": {
+    "prompt": "Escribe el número de plazas libres. La capacidad es 30.",
+    "cases": [
+      {
+        "input": "12 plazas ocupadas",
+        "expected": "18"
+      },
+      {
+        "input": "30 plazas ocupadas",
+        "expected": "0"
+      },
+      {
+        "input": "Ninguna plaza ocupada",
+        "expected": "30"
+      }
+    ]
+  },
+  "fundamentos-logica-bucles": {
+    "prompt": "Predice la salida de un acumulador que empieza en cero.",
+    "cases": [
+      {
+        "input": "Importes [4, 8, 3]",
+        "expected": "15"
+      },
+      {
+        "input": "Lista vacía",
+        "expected": "0"
+      }
+    ],
+    "trace": {
+      "title": "Observa el acumulador",
+      "steps": [
+        "Inicio: total = 0",
+        "Lee 4: total = 0 + 4 = 4",
+        "Lee 8: total = 4 + 8 = 12",
+        "Lee 3: total = 12 + 3 = 15"
+      ]
+    }
+  },
+  "fundamentos-algoritmos-busquedas": {
+    "prompt": "Escribe el índice de base cero o -1 si el número no aparece. Usa [3, 7, 10, 15, 21].",
+    "cases": [
+      {
+        "input": "Busca 15",
+        "expected": "3"
+      },
+      {
+        "input": "Busca 4",
+        "expected": "-1"
+      }
+    ],
+    "trace": {
+      "title": "Sigue la búsqueda binaria de 15",
+      "steps": [
+        "Intervalo de índices [0, 4]. Centro: índice 2, valor 10.",
+        "15 > 10. Conserva el intervalo [3, 4].",
+        "Centro: índice 3, valor 15. Devuelve 3."
+      ]
+    }
+  },
+  "fundamentos-resolucion-algoritmo": {
+    "prompt": "Escribe el stock restante después de aplicar las reglas del caso. El stock inicial es 8.",
+    "cases": [
+      {
+        "input": "Cantidad 5",
+        "expected": "3"
+      },
+      {
+        "input": "Cantidad 8",
+        "expected": "0"
+      },
+      {
+        "input": "Cantidad 9",
+        "expected": "8"
+      }
+    ]
+  },
+  "javascript-funciones": {
+    "prompt": "Escribe únicamente el número que devuelve cada llamada.",
+    "cases": [
+      {
+        "input": "subtotal(80, 4)",
+        "expected": "320"
+      },
+      {
+        "input": "subtotal(90, 0)",
+        "expected": "0"
+      }
+    ]
+  },
+  "sql-agregaciones": {
+    "prompt": "Usa las tres filas del ejemplo. Escribe el resultado de cada expresión con el filtro por confirmado.",
+    "cases": [
+      {
+        "input": "COUNT(*)",
+        "expected": "2"
+      },
+      {
+        "input": "COUNT(importe)",
+        "expected": "1"
+      },
+      {
+        "input": "SUM(importe)",
+        "expected": "450"
+      }
+    ]
+  },
+  "javascript-gastos-colecciones": {
+    "prompt": "Escribe solo el número que devuelve cada consulta del resumen.",
+    "cases": [
+      {
+        "input": "Con dos gastos válidos de 35 y 80, ¿cuál es el total?",
+        "expected": "115"
+      },
+      {
+        "input": "Si solo el segundo gasto es inválido, ¿qué índice guarda descartados?",
+        "expected": "1"
+      }
+    ]
+  },
+  "sql-reportes-agrupados": {
+    "prompt": "Responde usando las filas del ejemplo.",
+    "cases": [
+      {
+        "input": "Con HAVING SUM(unidades) >= 4, ¿cuántas filas devuelve?",
+        "expected": "2"
+      },
+      {
+        "input": "Después de WHERE, ¿cuántos movimientos se conservan?",
+        "expected": "3"
+      }
+    ]
+  },
+  "csharp-metodos-inventario": {
+    "prompt": "Escribe el valor de Restante.",
+    "cases": [
+      {
+        "input": "CalcularSalida(5, 0)",
+        "expected": "5"
+      },
+      {
+        "input": "CalcularSalida(5, 4)",
+        "expected": "1"
+      }
+    ]
+  },
+  "php-funciones-inventario": {
+    "prompt": "Escribe el número que devuelve restante.",
+    "cases": [
+      {
+        "input": "calcularSalida(8, 8)",
+        "expected": "0"
+      },
+      {
+        "input": "calcularSalida(8, 9)",
+        "expected": "8"
+      }
+    ]
+  },
+  "cpp-funciones-stock": {
+    "prompt": "Escribe verdadero o falso para cada llamada.",
+    "cases": [
+      {
+        "input": "puedeSalir(8, 8)",
+        "expected": "verdadero"
+      },
+      {
+        "input": "puedeSalir(8, 9)",
+        "expected": "falso"
+      }
+    ]
+  },
+  "dart-funciones-gastos": {
+    "prompt": "Escribe el entero que devuelve calcularSaldo.",
+    "cases": [
+      {
+        "input": "calcularSaldo(150, [100, 60])",
+        "expected": "-10"
+      },
+      {
+        "input": "calcularSaldo(150, [])",
+        "expected": "150"
+      }
+    ]
+  },
+  "react-inventario-listas": {
+    "prompt": "Responde según el ejemplo original.",
+    "cases": [
+      {
+        "input": "¿Cuántas filas se renderizan?",
+        "expected": "3"
+      },
+      {
+        "input": "¿Qué texto aparece después de «Lápiz:»?",
+        "expected": "Agotado"
+      }
+    ]
+  },
+  "nodejs-gastos-cli": {
+    "prompt": "Escribe un número en cada caso.",
+    "cases": [
+      {
+        "input": "Total de node gastos.mjs 35 15",
+        "expected": "50"
+      },
+      {
+        "input": "Código de salida con node gastos.mjs 35 abc",
+        "expected": "1"
+      }
+    ]
+  }
+}

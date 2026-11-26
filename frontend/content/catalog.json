@@ -1,0 +1,11 @@
+[
+  "fundamentals/course.json",
+  "languages/csharp/course.json",
+  "languages/cpp/course.json",
+  "languages/javascript/course.json",
+  "languages/sql/course.json",
+  "languages/dart/course.json",
+  "languages/php/course.json",
+  "languages/react/course.json",
+  "languages/nodejs/course.json"
+]

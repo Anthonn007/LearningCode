@@ -1,0 +1,141 @@
+{
+  "id": "csharp",
+  "title": "C#",
+  "description": "Lenguaje para aplicaciones, servicios y APIs con .NET.",
+  "levels": [
+    "beginner",
+    "intermediate",
+    "advanced",
+    "professional"
+  ],
+  "prerequisites": [
+    "fundamentos"
+  ],
+  "modules": [
+    {
+      "id": "beginner",
+      "title": "Estructuras y herramientas básicas",
+      "level": "beginner",
+      "topics": [
+        "Instalación de .NET",
+        "Visual Studio y Visual Studio Code",
+        "Estructura de un programa",
+        "Variables",
+        "Tipos de datos",
+        "Operadores",
+        "Bucles",
+        "Arreglos",
+        "Entrada y salida de datos"
+      ],
+      "lessons": [
+        {
+          "id": "csharp-introduccion",
+          "title": "Variables y salida en C#",
+          "level": "beginner",
+          "estimatedMinutes": 12,
+          "contentFile": "beginner/introduccion.md",
+          "exercise": {
+            "prompt": "Cambia el ejemplo para vender 4 unidades a 275 pesos. Escribe el total esperado antes de ejecutar.",
+            "hint": "Solo debes cambiar los dos valores iniciales.",
+            "solution": "Declara precio = 275 y cantidad = 4. La consola muestra 1100."
+          }
+        },
+        {
+          "id": "csharp-decisiones",
+          "title": "Decisiones con if y else",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "beginner/decisiones.md",
+          "terms": [
+            "condicional",
+            "caso-limite"
+          ],
+          "exercise": {
+            "prompt": "Predice la salida con cantidades 3, 9 y -1 si el stock sigue siendo 8.",
+            "hint": "Una cantidad debe superar cero y ser como máximo igual al stock.",
+            "solution": "Con 3 se imprime «Aceptado. Quedan 5». Con 9 y -1 se imprime «Solicitud rechazada»."
+          }
+        },
+        {
+          "id": "csharp-metodos-inventario",
+          "title": "Métodos para calcular una salida de inventario",
+          "level": "beginner",
+          "estimatedMinutes": 18,
+          "contentFile": "beginner/metodos-inventario.md",
+          "terms": [
+            "funcion",
+            "caso-prueba"
+          ],
+          "exercise": {
+            "prompt": "Predice el estado y las unidades restantes para CalcularSalida(5, 0) y CalcularSalida(5, 4).",
+            "hint": "El primer retorno se activa cuando la cantidad es cero o negativa.",
+            "solution": "Con cantidad 0 devuelve cantidad inválida y 5. Con cantidad 4 devuelve aceptada y 1."
+          }
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Aplicaciones y herramientas intermedias",
+      "level": "intermediate",
+      "topics": [
+        "Programación orientada a objetos",
+        "Colecciones",
+        "Listas y diccionarios",
+        "Interfaces",
+        "Clases abstractas",
+        "Genéricos",
+        "LINQ",
+        "Manejo de excepciones",
+        "Manipulación de archivos",
+        "Nullable types",
+        "Records"
+      ],
+      "lessons": []
+    },
+    {
+      "id": "advanced",
+      "title": "Técnicas avanzadas",
+      "level": "advanced",
+      "topics": [
+        "Delegados",
+        "Eventos",
+        "Expresiones lambda",
+        "Async y await",
+        "Tasks",
+        "Concurrencia",
+        "Inyección de dependencias",
+        "Principios SOLID",
+        "Patrones de diseño",
+        "Gestión de recursos"
+      ],
+      "lessons": []
+    },
+    {
+      "id": "professional",
+      "title": "Aplicación profesional",
+      "level": "professional",
+      "topics": [
+        "ASP.NET Core",
+        "Web APIs",
+        "Entity Framework Core",
+        "Migraciones",
+        "DTOs",
+        "Controladores",
+        "Servicios",
+        "Repositorios",
+        "Middleware",
+        "Autenticación",
+        "Autorización",
+        "JWT",
+        "Swagger",
+        "Logging",
+        "Pruebas unitarias",
+        "Arquitectura en capas",
+        "Clean Architecture",
+        "Despliegue de aplicaciones"
+      ],
+      "lessons": []
+    }
+  ]
+}

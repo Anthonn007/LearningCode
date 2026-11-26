@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  --bg: #0d1220; --panel: #171f31; --border: #344059; --text: #f0f4ff;
+  --muted: #b8c4dc; --accent: #8ff0cf; --on-accent: #08291f; --hero: #192e45;
+  font: 100%/1.6 system-ui, sans-serif;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f7fc; --panel: #fff; --border: #c5d0e0; --text: #172238;
+  --muted: #465675; --accent: #00674f; --on-accent: #fff; --hero: #dceaf7;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr); min-height: 100vh; grid-template-rows: auto 1fr; }
+body.menu-closed { grid-template-columns: minmax(0, 1fr); }
+.top { grid-column: 1 / -1; display: flex; gap: .8rem; align-items: center; flex-wrap: wrap;
+  padding: .8rem clamp(.8rem, 3vw, 2rem); border-bottom: 1px solid var(--border); background: var(--panel); }
+#brand { font-weight: 800; color: var(--text); text-decoration: none; }
+#theme { margin-inline-start: auto; }
+aside { padding: 1.5rem 1rem; border-inline-end: 1px solid var(--border); }
+aside nav { display: grid; gap: .3rem; }
+aside a { color: var(--text); padding: .6rem .8rem; border-radius: .6rem; text-decoration: none; }
+aside a:hover, aside a[aria-current] { background: var(--panel); color: var(--accent); }
+main { padding: clamp(1rem, 4vw, 3rem); width: min(100%, 86rem); margin-inline: auto; }
+.skip { position: absolute; inset: .5rem auto auto .5rem; transform: translateY(-150%); }
+.skip:focus { transform: none; background: var(--panel); z-index: 2; }
+a { color: var(--accent); }
+button, .button { font: inherit; display: inline-block; border: 1px solid var(--border);
+  border-radius: .6rem; background: var(--panel); color: var(--text); padding: .4rem .85rem; cursor: pointer; text-decoration: none; }
+.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 700; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 5vw, 3.7rem); margin: .25em 0; letter-spacing: -.045em; }
+h2 { margin-block: 1.2em .5em; }
+p, article li { max-width: 72ch; }
+.muted, small { color: var(--muted); }
+.hero, .card { border: 1px solid var(--border); border-radius: 1rem; padding: clamp(1rem, 3vw, 2rem); }
+.hero { background: linear-gradient(125deg, var(--hero), var(--panel)); }
+.card { background: var(--panel); min-width: 0; }
+.card h2, .card h3 { margin-top: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-block: 1rem; }
+.lesson { max-width: 52rem; }
+pre { overflow: auto; padding: 1rem; background: var(--bg); border: 1px solid var(--border); border-radius: .6rem; }
+code { font-family: Consolas, monospace; }
+details { margin-block: .7rem; }
+summary { cursor: pointer; font-weight: 650; }
+progress { width: 100%; accent-color: var(--accent); }
+#status:not(:empty) { position: fixed; bottom: .75rem; right: .75rem; padding: .55rem 1rem;
+  background: var(--panel); border: 1px solid var(--border); border-radius: .6rem; margin: 0; }
+@media (max-width: 48rem) {
+  body { display: block; }
+  aside { border-inline-end: 0; border-bottom: 1px solid var(--border); padding: .35rem; }
+  aside nav { display: flex; flex-wrap: wrap; }
+}
+
+input[type="search"], select {
+  font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--border);
+  border-radius: .5rem; padding: .4rem .65rem; max-width: 100%;
+}
+fieldset { border: 1px solid var(--border); border-radius: .6rem; margin: 1rem 0; }
+fieldset label { display: inline-flex; align-items: center; gap: .35rem; margin: .25rem .75rem .25rem 0; }
+fieldset input { accent-color: var(--accent); }
+.path-steps li { padding-block: .35rem; }
+
+.project-stage { margin-block: 1rem; }
+.project-stage input { accent-color: var(--accent); }
+
+.practice { margin-block: 1rem; }
+.practice label { display: grid; gap: .25rem; margin-block: .65rem; }
+.practice input, .practice textarea {
+  font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border);
+  border-radius: .5rem; padding: .5rem; min-width: 0;
+}
+.practice textarea { font-family: Consolas, monospace; width: 100%; resize: vertical; }
+.practice form, .practice button[type="submit"] { margin-top: .65rem; }
+.practice [aria-invalid="true"] { outline: 2px solid currentColor; }

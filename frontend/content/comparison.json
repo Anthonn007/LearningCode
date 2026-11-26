@@ -1,0 +1,105 @@
+[
+  {
+    "title": "Variables y constantes",
+    "description": "El ejemplo guarda un precio de 150 y una cantidad que podría cambiar.",
+    "examples": [
+      {
+        "course": "csharp",
+        "code": "const int precio = 150;\nint cantidad = 3;",
+        "note": "C# comprueba el tipo al compilar y exige que una constante pueda calcularse en tiempo de compilación."
+      },
+      {
+        "course": "cpp",
+        "code": "const int precio = 150;\nint cantidad = 3;",
+        "note": "const impide modificar precio mediante ese identificador. C++ también ofrece constexpr para valores evaluables al compilar."
+      },
+      {
+        "course": "javascript",
+        "code": "const precio = 150;\nlet cantidad = 3;",
+        "note": "const impide reasignar el identificador y let lo permite. El tipo corresponde al valor."
+      },
+      {
+        "course": "dart",
+        "code": "const int precio = 150;\nint cantidad = 3;",
+        "note": "const exige un valor conocido al compilar. final admite inicializarlo una vez durante la ejecución."
+      },
+      {
+        "course": "php",
+        "code": "const PRECIO = 150;\n$cantidad = 3;",
+        "note": "Las variables llevan $. Una constante declarada con const se usa por su nombre sin $."
+      },
+      {
+        "course": "sql",
+        "code": "DECLARE @precio int = 150;\nDECLARE @cantidad int = 3;",
+        "note": "Las variables locales de T-SQL se declaran con un tipo y pueden reasignarse. DECLARE crea variables, así que @precio también puede cambiar."
+      }
+    ]
+  },
+  {
+    "title": "Condicionales",
+    "description": "El ejemplo produce «Gratis» cuando el total alcanza 1000.",
+    "examples": [
+      {
+        "course": "csharp",
+        "code": "string envio = total >= 1000 ? \"Gratis\" : \"Con cargo\";",
+        "note": "La expresión elige una de dos cadenas a partir de una condición booleana."
+      },
+      {
+        "course": "cpp",
+        "code": "const char* envio = total >= 1000 ? \"Gratis\" : \"Con cargo\";",
+        "note": "La expresión elige uno de los dos literales de cadena."
+      },
+      {
+        "course": "javascript",
+        "code": "const envio = total >= 1000 ? 'Gratis' : 'Con cargo';",
+        "note": "El operador condicional devuelve el valor de la rama elegida."
+      },
+      {
+        "course": "dart",
+        "code": "final envio = total >= 1000 ? 'Gratis' : 'Con cargo';",
+        "note": "Dart infiere String y exige una condición booleana."
+      },
+      {
+        "course": "php",
+        "code": "$envio = $total >= 1000 ? 'Gratis' : 'Con cargo';",
+        "note": "La expresión selecciona una cadena y la asigna a $envio."
+      },
+      {
+        "course": "sql",
+        "code": "SELECT CASE WHEN @total >= 1000 THEN N'Gratis'\n            ELSE N'Con cargo' END AS envio;",
+        "note": "CASE es una expresión para calcular un valor. Dentro de una consulta sobre una tabla puede evaluarse por fila."
+      }
+    ]
+  },
+  {
+    "title": "Funciones",
+    "description": "El mismo cálculo recibe precio y cantidad y devuelve su producto.",
+    "examples": [
+      {
+        "course": "csharp",
+        "code": "static int Subtotal(int precio, int cantidad)\n{\n    return precio * cantidad;\n}",
+        "note": "La firma declara los tipos de los parámetros y del resultado."
+      },
+      {
+        "course": "cpp",
+        "code": "int subtotal(int precio, int cantidad) {\n    return precio * cantidad;\n}",
+        "note": "La firma declara los enteros que recibe y devuelve."
+      },
+      {
+        "course": "javascript",
+        "code": "function subtotal(precio, cantidad) {\n  return precio * cantidad;\n}",
+        "note": "La declaración no especifica tipos. Valida los datos si llegan desde un formulario."
+      },
+      {
+        "course": "dart",
+        "code": "int subtotal(int precio, int cantidad) {\n  return precio * cantidad;\n}",
+        "note": "El analizador comprueba los tipos contra la firma."
+      },
+      {
+        "course": "php",
+        "code": "function subtotal(int $precio, int $cantidad): int {\n    return $precio * $cantidad;\n}",
+        "note": "Los parámetros y el resultado se declaran enteros. El modo de tipos afecta la coerción escalar."
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "prompt": "Responde cada caso. Puedes revisar y volver a comprobar tus respuestas.",
+  "cases": [
+    {
+      "input": "Precio 80 y cantidad 3. Escribe el subtotal.",
+      "expected": "240"
+    },
+    {
+      "input": "Stock 8. Solicitas 8 unidades. Escribe el stock restante.",
+      "expected": "0"
+    },
+    {
+      "input": "Una cola contiene A, B y C, en ese orden de llegada. Escribe qué elemento sale primero.",
+      "expected": "A"
+    },
+    {
+      "input": "En el arreglo ordenado [2, 4, 6, 8], escribe el índice de base cero del 6.",
+      "expected": "2"
+    },
+    {
+      "input": "Un recorrido hace una operación por elemento. Escribe la cota de crecimiento con la notación O(n).",
+      "expected": "O(n)"
+    }
+  ]
+}
