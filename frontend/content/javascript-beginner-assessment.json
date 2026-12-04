@@ -1,0 +1,30 @@
+{
+  "title": "Evaluación de JavaScript principiante",
+  "prompt": "Responde los seis casos. Puedes corregir tus respuestas antes de pasar al proyecto.",
+  "cases": [
+    {
+      "input": "¿Qué valor imprime console.log(120 + 80)?",
+      "expected": "200"
+    },
+    {
+      "input": "¿Qué valor booleano devuelve '12' === 12? Escribe true o false.",
+      "expected": "false"
+    },
+    {
+      "input": "Presupuesto 100 y gastos de 125. ¿Cuál es el exceso?",
+      "expected": "25"
+    },
+    {
+      "input": "¿Qué total suma un bucle for…of al recorrer [30, 0, 15]?",
+      "expected": "45"
+    },
+    {
+      "input": "¿Qué devuelve subtotal(35, 2) si multiplica precio por cantidad?",
+      "expected": "70"
+    },
+    {
+      "input": "En un arreglo de tres gastos, ¿cuál es el índice del último?",
+      "expected": "2"
+    }
+  ]
+}

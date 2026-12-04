@@ -36,3 +36,5 @@
 - Se conectaron cuatro lecciones de JavaScript, C#, PHP y T-SQL con los proyectos de gastos e inventario.
 
 - Se enlazaron nuevas pr?cticas de C++, Dart, React y Node.js con los dos proyectos guiados.
+
+- El nivel principiante de JavaScript tiene siete lecciones, evaluación formativa y acceso al proyecto Calculadora de gastos.

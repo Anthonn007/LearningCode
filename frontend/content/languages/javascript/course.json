@@ -16,17 +16,24 @@
       "id": "beginner",
       "title": "Estructuras y herramientas básicas",
       "level": "beginner",
-      "topics": [
-        "Introducción a JavaScript",
-        "Consola del navegador",
-        "Variables",
-        "Var, let y const",
-        "Tipos de datos",
-        "Operadores",
-        "Condicionales",
-        "Bucles"
-      ],
+      "topics": [],
       "lessons": [
+        {
+          "id": "javascript-consola",
+          "title": "JavaScript en la consola del navegador",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "beginner/consola.md",
+          "terms": [
+            "runtime",
+            "depuracion"
+          ],
+          "exercise": {
+            "prompt": "Predice el número que imprime console.log(35 + 15). Indica qué significa ReferenceError al escribir monto sin haberlo declarado.",
+            "hint": "Primero se evalúa la suma. Un identificador necesita una declaración visible.",
+            "solution": "Imprime 50. ReferenceError indica que el nombre monto no puede resolverse en ese contexto."
+          }
+        },
         {
           "id": "javascript-introduccion",
           "title": "Variables y tipos en JavaScript",
@@ -37,6 +44,54 @@
             "prompt": "Con capacidad 20 y 7 asistentes, simula la llegada de 4 y calcula los lugares libres.",
             "hint": "Actualiza asistentes antes de restarlo de capacidad.",
             "solution": "El nuevo contador es 11. Quedan 9 lugares libres."
+          }
+        },
+        {
+          "id": "javascript-operadores",
+          "title": "Tipos, operadores y comparaciones estrictas",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "beginner/operadores.md",
+          "terms": [
+            "variable",
+            "condicional"
+          ],
+          "exercise": {
+            "prompt": "Predice las salidas de '5' + 2, Number('5') + 2 y '5' === 5.",
+            "hint": "El operador + concatena si uno de esos operandos es texto. === conserva la distinción de tipos.",
+            "solution": "Las salidas son la cadena «52», el número 7 y false."
+          }
+        },
+        {
+          "id": "javascript-condicionales",
+          "title": "Decisiones y estados con if y else",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "beginner/condicionales.md",
+          "terms": [
+            "condicional",
+            "caso-limite"
+          ],
+          "exercise": {
+            "prompt": "Con presupuesto 200, predice la salida para gastos de 199, 200 y 201.",
+            "hint": "La condición de igualdad solo coincide cuando saldo es 0.",
+            "solution": "Disponible: 1. Presupuesto agotado. Exceso: 1."
+          }
+        },
+        {
+          "id": "javascript-bucles",
+          "title": "Recorrer gastos con for y for…of",
+          "level": "beginner",
+          "estimatedMinutes": 15,
+          "contentFile": "beginner/bucles.md",
+          "terms": [
+            "bucle",
+            "arreglo"
+          ],
+          "exercise": {
+            "prompt": "Con [30, 0, 15], indica los totales parciales y el último índice mostrado.",
+            "hint": "La posición inicial es cero. El importe cero se visita y no cambia el total.",
+            "solution": "Los parciales son 30, 30 y 45. El último índice es 2."
           }
         },
         {
@@ -71,7 +126,13 @@
             "solution": "El total es 105 y el índice descartado es 1."
           }
         }
-      ]
+      ],
+      "assessment": {
+        "id": "javascript-principiante",
+        "title": "Evaluaci?n de JavaScript principiante",
+        "file": "javascript-beginner-assessment.json",
+        "project": "calculadora-gastos"
+      }
     },
     {
       "id": "intermediate",

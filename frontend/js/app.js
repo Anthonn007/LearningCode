@@ -3,7 +3,7 @@ import { createStore } from './store.js';
 import { loadCourses, loadLesson, loadResource } from './content.js';
 import { glossary, glossaryUrl, comparison, pathsPage } from './resources.js';
 import { element as el, link, button, disclosure, renderMarkdown } from './dom.js';
-import { currentRoute, courseUrl, lessonUrl } from './router.js';
+import { currentRoute, courseUrl, lessonUrl, projectUrl, assessmentUrl } from './router.js';
 import { projectCatalog, projectPage } from './projects.js';
 import { practiceView, traceView, scratchpad } from './practice.js';
 import { professionalPage } from './professional.js';
@@ -142,6 +142,7 @@ function coursePage(course, collection, selectedModule) {
       }
       const body = el('div');
       if (list.childElementCount) body.append(list);
+      if (module.assessment) body.append(link(module.assessment.title, assessmentUrl(module.assessment.id), 'button'));
       if (module.topics.length) body.append(el('p', 'Temario planificado · ' + module.topics.join(' · ')));
       const panel = disclosure(module.title + (module.lessons.length ? '' : ' · Planificado'), body);
       panel.open = selectedModule ? module.id === selectedModule : module.lessons.length > 0;
@@ -210,6 +211,8 @@ async function lessonPage(course, lesson) {
   const index = sequence.indexOf(lesson);
   if (sequence[index - 1]) actions.append(link('Lección anterior', lessonUrl(course, sequence[index - 1]), 'button'));
   if (sequence[index + 1]) actions.append(link('Siguiente lección', lessonUrl(course, sequence[index + 1]), 'button'));
+  const module = course.modules.find(item => item.assessment && item.lessons.at(-1) === lesson);
+  if (module) actions.append(link('Abrir evaluación del nivel', assessmentUrl(module.assessment.id), 'button'));
   root.append(actions);
   return root;
 }
@@ -234,15 +237,31 @@ async function render() {
     else if (route.page === 'comparison') view = comparison(await loadResource('comparison.json'), collection);
     else if (route.page === 'paths') view = pathsPage(await loadResource('paths.json'), collection, store.state.completed);
     else if (route.page === 'assessment') {
-      const exam = await loadResource('assessment.json');
-      const prepared = el('section', null, { class: 'lesson' });
-      prepared.append(el('h1', 'Evaluación de Fundamentos'),
-        el('p', store.state.exercises.includes('evaluacion-fundamentos') ? 'Ya completaste esta evaluación.' : 'Comprueba lo aprendido con cinco casos.'),
-        practiceView(exam, () => {
-          if (!store.state.exercises.includes('evaluacion-fundamentos')) store.toggle('exercises', 'evaluacion-fundamentos');
-          prepared.querySelector('p').textContent = 'Ya completaste esta evaluación.';
-        }, 'Casos de evaluación'));
-      view = prepared;
+      const fundamentals = { id: 'fundamentos', title: 'Evaluación de Fundamentos', file: 'assessment.json' };
+      const published = collection.flatMap(course => course.modules.flatMap(module => module.assessment
+        ? [{ ...module.assessment, course }] : []));
+      const assessment = route.assessmentId ? published.find(item => item.id === route.assessmentId) : fundamentals;
+      if (!assessment) {
+        view = heading('Evaluación no encontrada');
+        view.append(link('Volver a cursos', '#/cursos', 'button'));
+      } else {
+        const exam = await loadResource(assessment.file);
+        const key = 'evaluacion-' + assessment.id;
+        const completedText = 'Ya completaste esta evaluación.';
+        const prepared = el('section', null, { class: 'lesson' });
+        const status = el('p', store.state.exercises.includes(key) ? completedText
+          : 'Comprueba lo aprendido con los casos de esta evaluación.', { role: 'status' });
+        prepared.append(el('h1', assessment.title), status,
+          practiceView(exam, () => {
+            if (!store.state.exercises.includes(key)) store.toggle('exercises', key);
+            status.textContent = completedText;
+          }, 'Casos de evaluación'));
+        const actions = el('div', null, { class: 'actions' });
+        if (assessment.course) actions.append(link('Volver al curso', courseUrl(assessment.course), 'button'));
+        if (assessment.project) actions.append(link('Abrir proyecto guiado', projectUrl(assessment.project), 'button primary'));
+        prepared.append(actions);
+        view = prepared;
+      }
     }
     else if (route.page === 'lab') view = await labPage();
     else if (route.page === 'account') view = await accountPage(store);

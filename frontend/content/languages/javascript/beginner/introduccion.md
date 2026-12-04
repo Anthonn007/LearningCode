@@ -8,7 +8,7 @@ Un contador de una tienda cambia cuando llega un cliente. La capacidad máxima p
 
 ## Concepto
 
-const pide una inicialización y evita reasignar ese identificador. let permite reasignarlo. El número 12 y la cadena «12» son valores de tipos diferentes.
+const pide una inicialización y evita reasignar ese identificador. let permite reasignarlo. var tambi?n permite reasignar, pero su alcance es de funci?n (o global en un script) y no de bloque. En c?digo nuevo, usa const por defecto y let cuando debas reasignar. El número 12 y la cadena «12» son valores de tipos diferentes.
 
 ## Ejemplo paso a paso
 

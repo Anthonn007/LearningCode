@@ -8,7 +8,7 @@ export function currentRoute() {
   if (parts[0] === 'profesional' && parts.length === 1) return { page: 'professional' };
   if (parts[0] === 'cuenta' && parts.length === 1) return { page: 'account' };
   if (parts[0] === 'laboratorio' && parts.length === 1) return { page: 'lab' };
-  if (parts[0] === 'evaluacion' && parts.length === 1) return { page: 'assessment' };
+  if (parts[0] === 'evaluacion' && parts.length <= 2) return { page: 'assessment', assessmentId: parts[1] };
   if (parts[0] === 'rutas' && parts.length === 1) return { page: 'paths' };
   if (parts[0] === 'proyectos' && parts.length <= 2) return { page: 'projects', projectId: parts[1] };
   if (parts[0] === 'curso' && parts[2] === 'modulo' && parts.length === 4) {
@@ -23,3 +23,5 @@ export const courseUrl = course => '#/curso/' + course.id;
 export const lessonUrl = (course, lesson) => courseUrl(course) + '/' + lesson.id;
 
 export const projectUrl = id => '#/proyectos/' + id;
+
+export const assessmentUrl = id => '#/evaluacion/' + id;

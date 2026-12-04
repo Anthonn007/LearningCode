@@ -47,3 +47,7 @@ Se a?adieron cuatro lecciones con correcci?n autom?tica sobre colecciones, m?tod
 ## M?s pr?cticas para los proyectos
 
 Se a?adieron cuatro lecciones con comprobaci?n autom?tica sobre funciones de inventario, saldos, listas de React y argumentos de consola.
+
+## JavaScript principiante
+
+Se incorporaron consola y depuración inicial, operadores, decisiones y bucles. El recorrido culmina con una evaluación de seis casos y el acceso a la calculadora de gastos.

@@ -159,3 +159,18 @@ test('las prácticas identifican respuestas y el progreso sincronizado se dedupl
   assert.deepEqual(mergeProgress(local, server).completed, ['una', 'otra']);
   assert.deepEqual(collectProgress(local), [{ kind: 'lesson', contentId: 'una' }]);
 });
+
+test('el nivel principiante de JavaScript enlaza la evaluación y el proyecto', async () => {
+  const course = await json(new URL('languages/javascript/course.json', base));
+  const beginner = course.modules.find(module => module.level === 'beginner');
+  assert.equal(beginner.lessons.length, 7);
+  assert.deepEqual(beginner.topics, []);
+  assert.equal(beginner.lessons[0].id, 'javascript-consola');
+  const assessment = await json(new URL(beginner.assessment.file, base));
+  assert.equal(assessment.cases.length, 6);
+  assert.ok(assessment.cases.every(item => item.input && item.expected));
+  const projects = await json(new URL('projects.json', base));
+  assert.ok(projects.some(project => project.id === beginner.assessment.project));
+  globalThis.location = { hash: '#/evaluacion/' + beginner.assessment.id };
+  assert.deepEqual(currentRoute(), { page: 'assessment', assessmentId: beginner.assessment.id });
+});
